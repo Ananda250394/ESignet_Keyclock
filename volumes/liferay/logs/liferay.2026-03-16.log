@@ -1,0 +1,737 @@
+2026-03-16 09:22:07.085 INFO  [main][PortalContextLoaderListener:114] JVM arguments: --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.base/java.lang.reflect=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/sun.net.www.protocol.http=ALL-UNNAMED --add-opens=java.base/sun.util.calendar=ALL-UNNAMED --add-opens=jdk.zipfs/jdk.nio.zipfs=ALL-UNNAMED --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.io=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED -Djava.util.logging.config.file=/opt/liferay/tomcat/conf/logging.properties -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager -Djdk.tls.ephemeralDHKeySize=2048 -Djava.protocol.handler.pkgs=org.apache.catalina.webresources -Dorg.apache.catalina.security.SecurityListener.UMASK=0027 -Dfile.encoding=UTF-8 -Djava.locale.providers=JRE,COMPAT,CLDR -Djava.net.preferIPv4Stack=true -Duser.timezone=GMT -Xms2560m -Xmx2560m -XX:MaxNewSize=1536m -XX:MaxMetaspaceSize=768m -XX:MetaspaceSize=768m -XX:NewSize=1536m -XX:SurvivorRatio=7 -Xms2048m -Xmx4096m -XX:MetaspaceSize=512m -XX:MaxMetaspaceSize=1024m -Dignore.endorsed.dirs= -Dcatalina.base=/opt/liferay/tomcat -Dcatalina.home=/opt/liferay/tomcat -Djava.io.tmpdir=/opt/liferay/tomcat/temp
+2026-03-16 09:22:15.126 WARN  [SystemExecutorServiceUtil-1][DialectDetector:73] Liferay is configured to use Hypersonic as its database. Do NOT use Hypersonic in production. Hypersonic is an embedded database useful for development and demonstration purposes. The database settings can be changed in portal-ext.properties.
+2026-03-16 09:22:15.130 INFO  [SystemExecutorServiceUtil-1][DialectDetector:144] Using dialect com.liferay.portal.dao.orm.hibernate.HSQLDialect for HSQL Database Engine 2.7
+2026-03-16 09:22:15.208 INFO  [SystemExecutorServiceUtil-1][DBInitUtil:100] Create tables and populate with default data
+2026-03-16 09:22:15.394 INFO  [main][ModuleFrameworkImpl:1355] Starting initial bundles
+2026-03-16 09:22:16.870 INFO  [main][InterpolationConfigurationPlugin:109] Configured directory for secrets: /opt/liferay/osgi/configs
+2026-03-16 09:22:17.327 INFO  [main][ModuleFrameworkImpl:1645] Started initial bundles
+2026-03-16 09:22:17.328 INFO  [main][ModuleFrameworkImpl:1690] Starting dynamic bundles
+2026-03-16 09:22:19.179 WARN  [Start Level: Equinox Container: 38fe0976-fb1d-4290-9b64-e2fff58503f6][SidecarManager:72] Liferay automatically starts a child process of Elasticsearch named sidecar for convenient development and demonstration purposes. Do NOT use sidecar in production. Refer to the documentation for details on the limitations of sidecar and instructions on configuring a remote Elasticsearch connection in the Control Panel.
+2026-03-16 09:22:27.958 INFO  [main][ModuleFrameworkImpl:1713] Started dynamic bundles
+2026-03-16 09:22:27.960 INFO  [main][ModuleFrameworkImpl:1720] Starting web bundles
+2026-03-16 09:22:29.944 INFO  [main][ModuleFrameworkImpl:1774] Started web bundles
+2026-03-16 09:22:29.946 INFO  [main][ModuleFrameworkImpl:283] Navigate to Control Panel > System > Gogo Shell and enter "lb" to see all bundles
+2026-03-16 09:22:31.963 ERROR [main][StartupAction:68] Files [/opt/liferay/tomcat/lib/ext/postgresql-42.6.0.jar] in /opt/liferay/tomcat/lib/ext are no longer read. Move them to /opt/liferay/tomcat/lib or /opt/liferay/tomcat/webapps/ROOT/WEB-INF/shielded-container-lib/.
+2026-03-16 09:22:31.967 INFO  [main][StartupHelperUtil:97] There are no patches installed
+2026-03-16 09:22:32.017 INFO  [main][LoggingTimer:74] Starting com.liferay.portal.events.StartupHelperUtil#initResourceActions
+2026-03-16 09:22:32.133 INFO  [main][LoggingTimer:35] Completed com.liferay.portal.events.StartupHelperUtil#initResourceActions in 116 ms
+2026-03-16 09:22:32.285 INFO  [main][LicenseManager:-1] Failed to find directory /opt/liferay/data/license
+2026-03-16 09:22:32.286 INFO  [main][LicenseManager:-1] No binary licenses found
+2026-03-16 09:22:32.827 INFO  [main][AutoDeployDir:152] Auto deploy scanner started for /opt/liferay/deploy
+2026-03-16 09:22:35.246 INFO  [SystemExecutorServiceUtil-8][Sidecar:103] Sidecar Elasticsearch liferay started at 127.0.0.1:9201
+2026-03-16 09:22:49.387 WARN  [liferay/mail-2][MailMessageListener:116] Email test@domain.invalid will be ignored because it is included in mail.send.blacklist
+2026-03-16 09:22:49.387 WARN  [liferay/mail-3][MailMessageListener:116] Email test@domain.invalid will be ignored because it is included in mail.send.blacklist
+2026-03-16 09:22:49.400 WARN  [liferay/mail-3][MailMessageListener:42] Skipping email because the sender is not specified
+2026-03-16 09:22:49.400 WARN  [liferay/mail-2][MailMessageListener:42] Skipping email because the sender is not specified
+2026-03-16 09:22:54.924 ERROR [SCR Component Actor][PropsHelperUtil:94] Unable to read /opt/liferay/portal-ext.properties
+java.io.FileNotFoundException: /opt/liferay/portal-ext.properties (Is a directory)
+	at java.io.FileInputStream.open0(Native Method) ~[?:?]
+	at java.io.FileInputStream.open(FileInputStream.java:219) ~[?:?]
+	at java.io.FileInputStream.<init>(FileInputStream.java:157) ~[?:?]
+	at com.liferay.portal.properties.swapper.internal.PropsHelperUtil.<clinit>(PropsHelperUtil.java:68) [bundleFile:?]
+	at com.liferay.portal.properties.swapper.internal.DefaultCompanyLogoSwapper.activate(DefaultCompanyLogoSwapper.java:24) [bundleFile:?]
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) ~[?:?]
+	at jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
+	at java.lang.reflect.Method.invoke(Method.java:566) ~[?:?]
+	at org.apache.felix.scr.impl.inject.methods.BaseMethod.invokeMethod(BaseMethod.java:228) [bundleFile:?]
+	at org.apache.felix.scr.impl.inject.methods.BaseMethod.access$500(BaseMethod.java:41) [bundleFile:?]
+	at org.apache.felix.scr.impl.inject.methods.BaseMethod$Resolved.invoke(BaseMethod.java:664) [bundleFile:?]
+	at org.apache.felix.scr.impl.inject.methods.BaseMethod.invoke(BaseMethod.java:510) [bundleFile:?]
+	at org.apache.felix.scr.impl.inject.methods.ActivateMethod.invoke(ActivateMethod.java:310) [bundleFile:?]
+	at org.apache.felix.scr.impl.inject.methods.ActivateMethod.invoke(ActivateMethod.java:300) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.SingleComponentManager.createImplementationObject(SingleComponentManager.java:341) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.SingleComponentManager.createComponent(SingleComponentManager.java:114) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.SingleComponentManager.getService(SingleComponentManager.java:983) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.SingleComponentManager.getServiceInternal(SingleComponentManager.java:956) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.AbstractComponentManager.activateInternal(AbstractComponentManager.java:765) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.AbstractComponentManager.enableInternal(AbstractComponentManager.java:666) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.AbstractComponentManager$1.run(AbstractComponentManager.java:456) [bundleFile:?]
+	at org.apache.felix.scr.impl.ComponentActorThread.run(ComponentActorThread.java:113) [bundleFile:?]
+	at java.lang.Thread.run(Thread.java:829) [?:?]
+2026-03-16 09:22:54.937 ERROR [SCR Component Actor][PropsHelperUtil:94] Unable to read portal-ext.properties
+java.io.FileNotFoundException: portal-ext.properties (Is a directory)
+	at java.io.FileInputStream.open0(Native Method) ~[?:?]
+	at java.io.FileInputStream.open(FileInputStream.java:219) ~[?:?]
+	at java.io.FileInputStream.<init>(FileInputStream.java:157) ~[?:?]
+	at com.liferay.portal.properties.swapper.internal.PropsHelperUtil.<clinit>(PropsHelperUtil.java:68) [bundleFile:?]
+	at com.liferay.portal.properties.swapper.internal.DefaultCompanyLogoSwapper.activate(DefaultCompanyLogoSwapper.java:24) [bundleFile:?]
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) ~[?:?]
+	at jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
+	at java.lang.reflect.Method.invoke(Method.java:566) ~[?:?]
+	at org.apache.felix.scr.impl.inject.methods.BaseMethod.invokeMethod(BaseMethod.java:228) [bundleFile:?]
+	at org.apache.felix.scr.impl.inject.methods.BaseMethod.access$500(BaseMethod.java:41) [bundleFile:?]
+	at org.apache.felix.scr.impl.inject.methods.BaseMethod$Resolved.invoke(BaseMethod.java:664) [bundleFile:?]
+	at org.apache.felix.scr.impl.inject.methods.BaseMethod.invoke(BaseMethod.java:510) [bundleFile:?]
+	at org.apache.felix.scr.impl.inject.methods.ActivateMethod.invoke(ActivateMethod.java:310) [bundleFile:?]
+	at org.apache.felix.scr.impl.inject.methods.ActivateMethod.invoke(ActivateMethod.java:300) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.SingleComponentManager.createImplementationObject(SingleComponentManager.java:341) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.SingleComponentManager.createComponent(SingleComponentManager.java:114) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.SingleComponentManager.getService(SingleComponentManager.java:983) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.SingleComponentManager.getServiceInternal(SingleComponentManager.java:956) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.AbstractComponentManager.activateInternal(AbstractComponentManager.java:765) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.AbstractComponentManager.enableInternal(AbstractComponentManager.java:666) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.AbstractComponentManager$1.run(AbstractComponentManager.java:456) [bundleFile:?]
+	at org.apache.felix.scr.impl.ComponentActorThread.run(ComponentActorThread.java:113) [bundleFile:?]
+	at java.lang.Thread.run(Thread.java:829) [?:?]
+2026-03-16 09:22:56.419 INFO  [main][VerifyProcess:65] Verifying com.liferay.search.experiences.internal.verify.SXPServiceVerifyProcess
+2026-03-16 09:22:56.976 INFO  [main][VerifyProcess:78] Completed verification process com.liferay.search.experiences.internal.verify.SXPServiceVerifyProcess in 560 ms
+2026-03-16 09:22:56.981 INFO  [main][VerifyProcess:65] Verifying com.liferay.portal.security.service.access.policy.internal.verify.SAPServiceVerifyProcess
+2026-03-16 09:22:56.982 INFO  [main][LoggingTimer:74] Starting com.liferay.portal.security.service.access.policy.internal.verify.SAPServiceVerifyProcess#verifyDefaultSAPEntry
+2026-03-16 09:22:56.998 INFO  [main][LoggingTimer:35] Completed com.liferay.portal.security.service.access.policy.internal.verify.SAPServiceVerifyProcess#verifyDefaultSAPEntry in 16 ms
+2026-03-16 09:22:57.000 INFO  [main][VerifyProcess:78] Completed verification process com.liferay.portal.security.service.access.policy.internal.verify.SAPServiceVerifyProcess in 19 ms
+2026-03-16 09:22:57.009 INFO  [main][VerifyProcess:65] Verifying com.liferay.portal.search.tuning.synonyms.web.internal.verify.SynonymSetsDatabaseImporterVerifyProcess
+2026-03-16 09:22:58.594 INFO  [main][VerifyProcess:78] Completed verification process com.liferay.portal.search.tuning.synonyms.web.internal.verify.SynonymSetsDatabaseImporterVerifyProcess in 1584 ms
+2026-03-16 09:23:00.270 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316092300217AOCEVPVM/admin-theme.war
+2026-03-16 09:23:01.168 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316092300217AOCEVPVM/admin-theme.war copied successfully
+2026-03-16 09:23:02.454 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316092302439GBSHMLNS/classic-theme.war
+2026-03-16 09:23:02.825 INFO  [SystemExecutorServiceUtil-6-com.liferay.portal.spring.extender.internal.configuration.ServiceConfigurationInitializer-com.liferay.change.tracking.service][VerifyProcess:65] Verifying com.liferay.commerce.product.internal.verify.CommerceProductServiceVerifyProcess
+2026-03-16 09:23:02.827 INFO  [SystemExecutorServiceUtil-6-com.liferay.portal.spring.extender.internal.configuration.ServiceConfigurationInitializer-com.liferay.change.tracking.service][LoggingTimer:74] Starting com.liferay.commerce.product.internal.verify.CommerceProductServiceVerifyProcess#verifyCPMeasurementUnits
+2026-03-16 09:23:03.018 INFO  [SystemExecutorServiceUtil-6-com.liferay.portal.spring.extender.internal.configuration.ServiceConfigurationInitializer-com.liferay.change.tracking.service][LoggingTimer:35] Completed com.liferay.commerce.product.internal.verify.CommerceProductServiceVerifyProcess#verifyCPMeasurementUnits in 191 ms
+2026-03-16 09:23:03.019 INFO  [SystemExecutorServiceUtil-6-com.liferay.portal.spring.extender.internal.configuration.ServiceConfigurationInitializer-com.liferay.change.tracking.service][VerifyProcess:78] Completed verification process com.liferay.commerce.product.internal.verify.CommerceProductServiceVerifyProcess in 194 ms
+2026-03-16 09:23:03.253 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316092302439GBSHMLNS/classic-theme.war copied successfully
+2026-03-16 09:23:04.231 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316092304217YCDDKUIA/dialect-theme.war
+2026-03-16 09:23:05.036 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316092304217YCDDKUIA/dialect-theme.war copied successfully
+2026-03-16 09:23:06.097 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316092306078OLSDSEJB/minium-theme.war
+2026-03-16 09:23:07.026 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316092306078OLSDSEJB/minium-theme.war copied successfully
+2026-03-16 09:23:08.093 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316092308079FZOJZIYK/speedwell-theme.war
+2026-03-16 09:23:09.007 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316092308079FZOJZIYK/speedwell-theme.war copied successfully
+2026-03-16 09:23:14.696 INFO  [SystemExecutorServiceUtil-6-com.liferay.portal.spring.extender.internal.configuration.ServiceConfigurationInitializer-com.liferay.change.tracking.service][VerifyProcess:65] Verifying com.liferay.commerce.internal.verify.CommerceAccountServiceVerifyProcess
+2026-03-16 09:23:14.698 INFO  [SystemExecutorServiceUtil-6-com.liferay.portal.spring.extender.internal.configuration.ServiceConfigurationInitializer-com.liferay.change.tracking.service][LoggingTimer:74] Starting com.liferay.commerce.internal.verify.CommerceAccountServiceVerifyProcess#verifyAccountRoles
+2026-03-16 09:23:14.704 INFO  [SystemExecutorServiceUtil-6-com.liferay.portal.spring.extender.internal.configuration.ServiceConfigurationInitializer-com.liferay.change.tracking.service][LoggingTimer:35] Completed com.liferay.commerce.internal.verify.CommerceAccountServiceVerifyProcess#verifyAccountRoles in 6 ms
+2026-03-16 09:23:14.706 INFO  [SystemExecutorServiceUtil-6-com.liferay.portal.spring.extender.internal.configuration.ServiceConfigurationInitializer-com.liferay.change.tracking.service][LoggingTimer:74] Starting com.liferay.commerce.internal.verify.CommerceAccountServiceVerifyProcess#verifyAccountGroup
+2026-03-16 09:23:14.710 INFO  [SystemExecutorServiceUtil-6-com.liferay.portal.spring.extender.internal.configuration.ServiceConfigurationInitializer-com.liferay.change.tracking.service][LoggingTimer:35] Completed com.liferay.commerce.internal.verify.CommerceAccountServiceVerifyProcess#verifyAccountGroup in 3 ms
+2026-03-16 09:23:14.711 INFO  [SystemExecutorServiceUtil-6-com.liferay.portal.spring.extender.internal.configuration.ServiceConfigurationInitializer-com.liferay.change.tracking.service][VerifyProcess:78] Completed verification process com.liferay.commerce.internal.verify.CommerceAccountServiceVerifyProcess in 15 ms
+2026-03-16 09:23:27.200 INFO  [SystemExecutorServiceUtil-6-com.liferay.portal.spring.extender.internal.configuration.ServiceConfigurationInitializer-com.liferay.change.tracking.service][VerifyProcess:65] Verifying com.liferay.portal.search.tuning.rankings.web.internal.verify.RankingsDatabaseImporterVerifyProcess
+2026-03-16 09:23:28.207 INFO  [SystemExecutorServiceUtil-6-com.liferay.portal.spring.extender.internal.configuration.ServiceConfigurationInitializer-com.liferay.change.tracking.service][VerifyProcess:78] Completed verification process com.liferay.portal.search.tuning.rankings.web.internal.verify.RankingsDatabaseImporterVerifyProcess in 1007 ms
+2026-03-16 09:23:28.262 INFO  [SystemExecutorServiceUtil-6-com.liferay.portal.spring.extender.internal.configuration.ServiceConfigurationInitializer-com.liferay.change.tracking.service][VerifyProcess:65] Verifying com.liferay.adaptive.media.document.library.thumbnails.internal.verify.DocumentLibraryThumbnailsConfigurationVerifyProcess
+2026-03-16 09:23:28.279 INFO  [SystemExecutorServiceUtil-6-com.liferay.portal.spring.extender.internal.configuration.ServiceConfigurationInitializer-com.liferay.change.tracking.service][VerifyProcess:78] Completed verification process com.liferay.adaptive.media.document.library.thumbnails.internal.verify.DocumentLibraryThumbnailsConfigurationVerifyProcess in 17 ms
+2026-03-16 09:23:29.993 INFO  [SystemExecutorServiceUtil-6-com.liferay.portal.spring.extender.internal.configuration.ServiceConfigurationInitializer-com.liferay.change.tracking.service][VerifyProcess:65] Verifying com.liferay.commerce.price.list.internal.verify.CommercePriceListServiceVerifyProcess
+2026-03-16 09:23:29.994 INFO  [SystemExecutorServiceUtil-6-com.liferay.portal.spring.extender.internal.configuration.ServiceConfigurationInitializer-com.liferay.change.tracking.service][LoggingTimer:74] Starting com.liferay.commerce.price.list.internal.verify.CommercePriceListServiceVerifyProcess#verifyBasePriceLists
+2026-03-16 09:23:30.001 INFO  [SystemExecutorServiceUtil-6-com.liferay.portal.spring.extender.internal.configuration.ServiceConfigurationInitializer-com.liferay.change.tracking.service][LoggingTimer:35] Completed com.liferay.commerce.price.list.internal.verify.CommercePriceListServiceVerifyProcess#verifyBasePriceLists in 7 ms
+2026-03-16 09:23:30.003 INFO  [SystemExecutorServiceUtil-6-com.liferay.portal.spring.extender.internal.configuration.ServiceConfigurationInitializer-com.liferay.change.tracking.service][VerifyProcess:78] Completed verification process com.liferay.commerce.price.list.internal.verify.CommercePriceListServiceVerifyProcess in 11 ms
+2026-03-16 09:24:03.049 ERROR [http-nio-8080-exec-2][AutoLoginFilter:247] Current URL / generates exception: com.liferay.portal.kernel.exception.SystemException: com.liferay.portal.kernel.encryptor.EncryptorException: com.liferay.portal.kernel.encryptor.EncryptorException: javax.crypto.BadPaddingException: Given final block not properly padded. Such issues can arise if a bad key is used during decryption.
+2026-03-16 09:24:30.729 INFO  [http-nio-8080-exec-4][BundleSiteInitializer:520] Initializing com.liferay.site.initializer.welcome for group 20117
+2026-03-16 09:24:30.749 INFO  [http-nio-8080-exec-4][BundleSiteInitializer:5576] Invoking addOrUpdateExpandoColumns took 3 ms
+2026-03-16 09:24:30.754 INFO  [http-nio-8080-exec-4][BundleSiteInitializer:5576] Invoking addOrUpdateRoles took 4 ms
+2026-03-16 09:24:30.756 INFO  [http-nio-8080-exec-4][BundleSiteInitializer:5576] Invoking addSiteSettings took 0 ms
+2026-03-16 09:24:30.758 INFO  [http-nio-8080-exec-4][BundleSiteInitializer:5576] Invoking addStyleBookEntries took 1 ms
+2026-03-16 09:24:30.760 INFO  [http-nio-8080-exec-4][BundleSiteInitializer:5576] Invoking addOrUpdateKnowledgeBaseArticles took 1 ms
+2026-03-16 09:24:30.761 INFO  [http-nio-8080-exec-4][BundleSiteInitializer:5576] Invoking setPLOEntries took 0 ms
+2026-03-16 09:24:30.762 INFO  [http-nio-8080-exec-4][BundleSiteInitializer:5576] Invoking addOrUpdateObjectFolders took 0 ms
+2026-03-16 09:24:30.763 INFO  [http-nio-8080-exec-4][BundleSiteInitializer:5576] Invoking addOrUpdateListTypeDefinitions took 0 ms
+2026-03-16 09:24:30.765 INFO  [http-nio-8080-exec-4][BundleSiteInitializer:5576] Invoking addSiteConfiguration took 1 ms
+2026-03-16 09:24:30.766 INFO  [http-nio-8080-exec-4][BundleSiteInitializer:5576] Invoking addOrUpdateDepotEntries took 0 ms
+2026-03-16 09:24:30.767 INFO  [http-nio-8080-exec-4][BundleSiteInitializer:5576] Invoking addOrUpdateSAPEntries took 0 ms
+2026-03-16 09:24:30.769 INFO  [http-nio-8080-exec-4][BundleSiteInitializer:5576] Invoking addOrUpdateOrganizations took 0 ms
+2026-03-16 09:24:30.770 INFO  [http-nio-8080-exec-4][BundleSiteInitializer:5576] Invoking addOrUpdateDDMStructures took 0 ms
+2026-03-16 09:24:30.773 INFO  [http-nio-8080-exec-4][BundleSiteInitializer:5576] Invoking addWorkflowDefinitions took 0 ms
+2026-03-16 09:24:30.776 INFO  [http-nio-8080-exec-4][BundleSiteInitializer:5576] Invoking addOrUpdateDataDefinitions took 2 ms
+2026-03-16 09:24:31.954 INFO  [http-nio-8080-exec-4][BundleSiteInitializer:5576] Invoking addOrUpdateLayouts took 1177 ms
+2026-03-16 09:24:31.955 INFO  [http-nio-8080-exec-4][BundleSiteInitializer:5576] Invoking addAccounts took 0 ms
+2026-03-16 09:24:31.957 INFO  [http-nio-8080-exec-4][BundleSiteInitializer:5576] Invoking addKeywords took 0 ms
+2026-03-16 09:24:32.001 INFO  [http-nio-8080-exec-4][BundleSiteInitializer:5576] Invoking addAccountGroups took 43 ms
+2026-03-16 09:24:32.003 INFO  [http-nio-8080-exec-4][BundleSiteInitializer:5576] Invoking addOrUpdateUserGroups took 0 ms
+2026-03-16 09:24:32.004 INFO  [http-nio-8080-exec-4][BundleSiteInitializer:5576] Invoking addOrUpdateTaxonomyVocabularies took 0 ms
+2026-03-16 09:24:32.013 INFO  [http-nio-8080-exec-4][BundleSiteInitializer:5576] Invoking updateLayoutSets took 8 ms
+2026-03-16 09:24:32.015 INFO  [http-nio-8080-exec-4][BundleSiteInitializer:5576] Invoking addAccountsOrganizations took 0 ms
+2026-03-16 09:24:32.016 INFO  [http-nio-8080-exec-4][BundleSiteInitializer:5576] Invoking addPortletSettings took 0 ms
+2026-03-16 09:24:37.721 INFO  [http-nio-8080-exec-4][BundleSiteInitializer:5576] Invoking addOrUpdateDocuments took 5704 ms
+2026-03-16 09:24:37.723 INFO  [http-nio-8080-exec-4][BundleSiteInitializer:5576] Invoking addOrUpdateBlogPostings took 1 ms
+2026-03-16 09:24:37.724 INFO  [http-nio-8080-exec-4][BundleSiteInitializer:5576] Invoking addFragmentEntries took 0 ms
+2026-03-16 09:24:37.725 INFO  [http-nio-8080-exec-4][BundleSiteInitializer:5576] Invoking addOrUpdateSXPBlueprint took 0 ms
+2026-03-16 09:24:37.726 INFO  [http-nio-8080-exec-4][BundleSiteInitializer:5576] Invoking addAccountGroupAssignments took 0 ms
+2026-03-16 09:24:37.728 INFO  [http-nio-8080-exec-4][BundleSiteInitializer:5576] Invoking addUserAccounts took 0 ms
+2026-03-16 09:24:37.732 INFO  [http-nio-8080-exec-4][BundleSiteInitializer:5576] Invoking addObjectDefinitions took 4 ms
+2026-03-16 09:24:37.734 INFO  [http-nio-8080-exec-4][BundleSiteInitializer:5576] Invoking addOrUpdateObjectRelationships took 0 ms
+2026-03-16 09:24:37.736 INFO  [http-nio-8080-exec-4][BundleSiteInitializer:5576] Invoking addOrUpdateAssetLinkEntries took 0 ms
+2026-03-16 09:24:37.737 INFO  [http-nio-8080-exec-4][BundleSiteInitializer:5576] Invoking addUserRoles took 0 ms
+2026-03-16 09:24:37.739 INFO  [http-nio-8080-exec-4][BundleSiteInitializer:5576] Invoking addOrUpdateObjectFields took 0 ms
+2026-03-16 09:24:37.740 INFO  [http-nio-8080-exec-4][BundleSiteInitializer:5576] Invoking addOrUpdateSegmentsEntries took 0 ms
+2026-03-16 09:24:37.742 INFO  [http-nio-8080-exec-4][BundleSiteInitializer:5576] Invoking addOrUpdateClientExtensionEntries took 1 ms
+2026-03-16 09:24:37.744 INFO  [http-nio-8080-exec-4][BundleSiteInitializer:5576] Invoking addRolesAssignments took 1 ms
+2026-03-16 09:24:37.745 INFO  [http-nio-8080-exec-4][BundleSiteInitializer:5576] Invoking publishObjectDefinitions took 0 ms
+2026-03-16 09:24:37.746 INFO  [http-nio-8080-exec-4][BundleSiteInitializer:5576] Invoking addOrUpdateNotificationTemplates took 0 ms
+2026-03-16 09:24:37.748 INFO  [http-nio-8080-exec-4][BundleSiteInitializer:5576] Invoking addOrUpdateAccountEntryRestrictions took 0 ms
+2026-03-16 09:24:37.749 INFO  [http-nio-8080-exec-4][BundleSiteInitializer:5576] Invoking addAssetListEntries took 0 ms
+2026-03-16 09:24:37.801 INFO  [http-nio-8080-exec-4][BundleSiteInitializer:5576] Invoking addOrUpdateDDMTemplates took 52 ms
+2026-03-16 09:24:37.802 INFO  [http-nio-8080-exec-4][BundleSiteInitializer:5576] Invoking addOrUpdateObjectActions took 0 ms
+2026-03-16 09:24:37.803 INFO  [http-nio-8080-exec-4][BundleSiteInitializer:5576] Invoking addOrUpdateJournalArticles took 0 ms
+2026-03-16 09:24:37.804 INFO  [http-nio-8080-exec-4][BundleSiteInitializer:5576] Invoking addOrUpdateObjectEntries took 0 ms
+2026-03-16 09:24:37.806 INFO  [http-nio-8080-exec-4][BundleSiteInitializer:5576] Invoking addCPDefinitions took 0 ms
+2026-03-16 09:24:37.807 INFO  [http-nio-8080-exec-4][BundleSiteInitializer:5576] Invoking addLayoutPageTemplates took 0 ms
+2026-03-16 09:24:40.436 INFO  [http-nio-8080-exec-4][BundleSiteInitializer:5576] Invoking addOrUpdateLayoutsContent took 2628 ms
+2026-03-16 09:24:42.518 INFO  [http-nio-8080-exec-4][BundleSiteInitializer:5576] Invoking addLayoutUtilityPageEntries took 2081 ms
+2026-03-16 09:24:42.520 INFO  [http-nio-8080-exec-4][BundleSiteInitializer:5576] Invoking addExpandoValues took 0 ms
+2026-03-16 09:24:42.522 INFO  [http-nio-8080-exec-4][BundleSiteInitializer:5576] Invoking addSegmentsExperiences took 1 ms
+2026-03-16 09:24:42.524 INFO  [http-nio-8080-exec-4][BundleSiteInitializer:5576] Invoking addOrUpdateResourcePermissions took 0 ms
+2026-03-16 09:24:42.525 INFO  [http-nio-8080-exec-4][BundleSiteInitializer:538] Initialized com.liferay.site.initializer.welcome for group 20117 in 11796 ms
+2026-03-16 09:24:42.738 INFO  [http-nio-8080-exec-2][IPGeocoderImpl:137] Use temp file /opt/liferay/tomcat/temp/20260316092442693VFCJTMMW
+2026-03-16 09:38:43.452 INFO  [com.liferay.portal.kernel.deploy.auto.AutoDeployScanner][AutoDeployDir:212] Processing activation-key-dxpdevelopment-7.4-developeractivationkeys.xml
+2026-03-16 09:38:50.656 INFO  [fileinstall-directory-watcher][LicenseManager:-1] DXP Development license validation passed
+2026-03-16 09:38:50.657 INFO  [fileinstall-directory-watcher][LicenseManager:-1] License registered for DXP Development
+2026-03-16 09:39:01.606 INFO  [main][PortalContextLoaderListener:114] JVM arguments: --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.base/java.lang.reflect=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/sun.net.www.protocol.http=ALL-UNNAMED --add-opens=java.base/sun.util.calendar=ALL-UNNAMED --add-opens=jdk.zipfs/jdk.nio.zipfs=ALL-UNNAMED --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.io=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED -Djava.util.logging.config.file=/opt/liferay/tomcat/conf/logging.properties -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager -Djdk.tls.ephemeralDHKeySize=2048 -Djava.protocol.handler.pkgs=org.apache.catalina.webresources -Dorg.apache.catalina.security.SecurityListener.UMASK=0027 -Dfile.encoding=UTF-8 -Djava.locale.providers=JRE,COMPAT,CLDR -Djava.net.preferIPv4Stack=true -Duser.timezone=GMT -Xms2560m -Xmx2560m -XX:MaxNewSize=1536m -XX:MaxMetaspaceSize=768m -XX:MetaspaceSize=768m -XX:NewSize=1536m -XX:SurvivorRatio=7 -Xms2048m -Xmx4096m -XX:MetaspaceSize=512m -XX:MaxMetaspaceSize=1024m -Dignore.endorsed.dirs= -Dcatalina.base=/opt/liferay/tomcat -Dcatalina.home=/opt/liferay/tomcat -Djava.io.tmpdir=/opt/liferay/tomcat/temp
+2026-03-16 09:39:05.004 WARN  [SystemExecutorServiceUtil-1][DialectDetector:73] Liferay is configured to use Hypersonic as its database. Do NOT use Hypersonic in production. Hypersonic is an embedded database useful for development and demonstration purposes. The database settings can be changed in portal-ext.properties.
+2026-03-16 09:39:05.008 INFO  [SystemExecutorServiceUtil-1][DialectDetector:144] Using dialect com.liferay.portal.dao.orm.hibernate.HSQLDialect for HSQL Database Engine 2.7
+2026-03-16 09:39:05.150 INFO  [main][ModuleFrameworkImpl:1355] Starting initial bundles
+2026-03-16 09:39:05.407 INFO  [main][InterpolationConfigurationPlugin:109] Configured directory for secrets: /opt/liferay/osgi/configs
+2026-03-16 09:39:05.791 INFO  [main][ModuleFrameworkImpl:1645] Started initial bundles
+2026-03-16 09:39:05.794 INFO  [main][ModuleFrameworkImpl:1690] Starting dynamic bundles
+2026-03-16 09:39:07.080 WARN  [Start Level: Equinox Container: 321bd6cc-f1d2-422b-8820-b9ca2054c27e][SidecarManager:72] Liferay automatically starts a child process of Elasticsearch named sidecar for convenient development and demonstration purposes. Do NOT use sidecar in production. Refer to the documentation for details on the limitations of sidecar and instructions on configuring a remote Elasticsearch connection in the Control Panel.
+2026-03-16 09:39:13.178 INFO  [main][ModuleFrameworkImpl:1713] Started dynamic bundles
+2026-03-16 09:39:13.180 INFO  [main][ModuleFrameworkImpl:1720] Starting web bundles
+2026-03-16 09:39:14.928 INFO  [main][ModuleFrameworkImpl:1774] Started web bundles
+2026-03-16 09:39:14.930 INFO  [main][ModuleFrameworkImpl:283] Navigate to Control Panel > System > Gogo Shell and enter "lb" to see all bundles
+2026-03-16 09:39:16.485 ERROR [main][StartupAction:68] Files [/opt/liferay/tomcat/lib/ext/postgresql-42.6.0.jar] in /opt/liferay/tomcat/lib/ext are no longer read. Move them to /opt/liferay/tomcat/lib or /opt/liferay/tomcat/webapps/ROOT/WEB-INF/shielded-container-lib/.
+2026-03-16 09:39:16.490 INFO  [main][StartupHelperUtil:97] There are no patches installed
+2026-03-16 09:39:16.574 INFO  [main][LoggingTimer:74] Starting com.liferay.portal.events.StartupHelperUtil#initResourceActions
+2026-03-16 09:39:16.624 INFO  [main][LoggingTimer:35] Completed com.liferay.portal.events.StartupHelperUtil#initResourceActions in 49 ms
+2026-03-16 09:39:16.932 INFO  [main][LicenseManager:-1] DXP Development license validation passed
+2026-03-16 09:39:17.678 INFO  [main][AutoDeployDir:152] Auto deploy scanner started for /opt/liferay/deploy
+2026-03-16 09:39:23.964 INFO  [SystemExecutorServiceUtil-9][Sidecar:103] Sidecar Elasticsearch liferay started at 127.0.0.1:9201
+2026-03-16 09:39:33.852 ERROR [SCR Component Actor][PropsHelperUtil:94] Unable to read /opt/liferay/portal-ext.properties
+java.io.FileNotFoundException: /opt/liferay/portal-ext.properties (Is a directory)
+	at java.io.FileInputStream.open0(Native Method) ~[?:?]
+	at java.io.FileInputStream.open(FileInputStream.java:219) ~[?:?]
+	at java.io.FileInputStream.<init>(FileInputStream.java:157) ~[?:?]
+	at com.liferay.portal.properties.swapper.internal.PropsHelperUtil.<clinit>(PropsHelperUtil.java:68) [bundleFile:?]
+	at com.liferay.portal.properties.swapper.internal.DefaultCompanyLogoSwapper.activate(DefaultCompanyLogoSwapper.java:24) [bundleFile:?]
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) ~[?:?]
+	at jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
+	at java.lang.reflect.Method.invoke(Method.java:566) ~[?:?]
+	at org.apache.felix.scr.impl.inject.methods.BaseMethod.invokeMethod(BaseMethod.java:228) [bundleFile:?]
+	at org.apache.felix.scr.impl.inject.methods.BaseMethod.access$500(BaseMethod.java:41) [bundleFile:?]
+	at org.apache.felix.scr.impl.inject.methods.BaseMethod$Resolved.invoke(BaseMethod.java:664) [bundleFile:?]
+	at org.apache.felix.scr.impl.inject.methods.BaseMethod.invoke(BaseMethod.java:510) [bundleFile:?]
+	at org.apache.felix.scr.impl.inject.methods.ActivateMethod.invoke(ActivateMethod.java:310) [bundleFile:?]
+	at org.apache.felix.scr.impl.inject.methods.ActivateMethod.invoke(ActivateMethod.java:300) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.SingleComponentManager.createImplementationObject(SingleComponentManager.java:341) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.SingleComponentManager.createComponent(SingleComponentManager.java:114) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.SingleComponentManager.getService(SingleComponentManager.java:983) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.SingleComponentManager.getServiceInternal(SingleComponentManager.java:956) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.AbstractComponentManager.activateInternal(AbstractComponentManager.java:765) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.AbstractComponentManager.enableInternal(AbstractComponentManager.java:666) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.AbstractComponentManager$1.run(AbstractComponentManager.java:456) [bundleFile:?]
+	at org.apache.felix.scr.impl.ComponentActorThread.run(ComponentActorThread.java:113) [bundleFile:?]
+	at java.lang.Thread.run(Thread.java:829) [?:?]
+2026-03-16 09:39:33.870 ERROR [SCR Component Actor][PropsHelperUtil:94] Unable to read portal-ext.properties
+java.io.FileNotFoundException: portal-ext.properties (Is a directory)
+	at java.io.FileInputStream.open0(Native Method) ~[?:?]
+	at java.io.FileInputStream.open(FileInputStream.java:219) ~[?:?]
+	at java.io.FileInputStream.<init>(FileInputStream.java:157) ~[?:?]
+	at com.liferay.portal.properties.swapper.internal.PropsHelperUtil.<clinit>(PropsHelperUtil.java:68) [bundleFile:?]
+	at com.liferay.portal.properties.swapper.internal.DefaultCompanyLogoSwapper.activate(DefaultCompanyLogoSwapper.java:24) [bundleFile:?]
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) ~[?:?]
+	at jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
+	at java.lang.reflect.Method.invoke(Method.java:566) ~[?:?]
+	at org.apache.felix.scr.impl.inject.methods.BaseMethod.invokeMethod(BaseMethod.java:228) [bundleFile:?]
+	at org.apache.felix.scr.impl.inject.methods.BaseMethod.access$500(BaseMethod.java:41) [bundleFile:?]
+	at org.apache.felix.scr.impl.inject.methods.BaseMethod$Resolved.invoke(BaseMethod.java:664) [bundleFile:?]
+	at org.apache.felix.scr.impl.inject.methods.BaseMethod.invoke(BaseMethod.java:510) [bundleFile:?]
+	at org.apache.felix.scr.impl.inject.methods.ActivateMethod.invoke(ActivateMethod.java:310) [bundleFile:?]
+	at org.apache.felix.scr.impl.inject.methods.ActivateMethod.invoke(ActivateMethod.java:300) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.SingleComponentManager.createImplementationObject(SingleComponentManager.java:341) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.SingleComponentManager.createComponent(SingleComponentManager.java:114) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.SingleComponentManager.getService(SingleComponentManager.java:983) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.SingleComponentManager.getServiceInternal(SingleComponentManager.java:956) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.AbstractComponentManager.activateInternal(AbstractComponentManager.java:765) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.AbstractComponentManager.enableInternal(AbstractComponentManager.java:666) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.AbstractComponentManager$1.run(AbstractComponentManager.java:456) [bundleFile:?]
+	at org.apache.felix.scr.impl.ComponentActorThread.run(ComponentActorThread.java:113) [bundleFile:?]
+	at java.lang.Thread.run(Thread.java:829) [?:?]
+2026-03-16 09:39:35.466 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316093935389JLWZCANB/admin-theme.war
+2026-03-16 09:39:36.712 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316093935389JLWZCANB/admin-theme.war copied successfully
+2026-03-16 09:39:38.405 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316093938296KHGTQVBL/classic-theme.war
+2026-03-16 09:39:39.384 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316093938296KHGTQVBL/classic-theme.war copied successfully
+2026-03-16 09:39:40.475 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316093940461TJCSLWJZ/dialect-theme.war
+2026-03-16 09:39:41.384 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316093940461TJCSLWJZ/dialect-theme.war copied successfully
+2026-03-16 09:39:42.474 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316093942456YGBRDPJA/minium-theme.war
+2026-03-16 09:39:43.528 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316093942456YGBRDPJA/minium-theme.war copied successfully
+2026-03-16 09:39:44.880 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316093944855NECBUVEA/speedwell-theme.war
+2026-03-16 09:39:46.029 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316093944855NECBUVEA/speedwell-theme.war copied successfully
+2026-03-16 09:42:06.041 INFO  [http-nio-8080-exec-3][IPGeocoderImpl:137] Use temp file /opt/liferay/tomcat/temp/20260316094206009MYEZETUF
+2026-03-16 09:43:20.628 WARN  [liferay/mail-2][MailMessageListener:116] Email test@domain.invalid will be ignored because it is included in mail.send.blacklist
+2026-03-16 09:43:20.630 WARN  [liferay/mail-2][MailMessageListener:42] Skipping email because the sender is not specified
+2026-03-16 10:23:35.199 INFO  [main][PortalContextLoaderListener:114] JVM arguments: --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.base/java.lang.reflect=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/sun.net.www.protocol.http=ALL-UNNAMED --add-opens=java.base/sun.util.calendar=ALL-UNNAMED --add-opens=jdk.zipfs/jdk.nio.zipfs=ALL-UNNAMED --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.io=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED -Djava.util.logging.config.file=/opt/liferay/tomcat/conf/logging.properties -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager -Djdk.tls.ephemeralDHKeySize=2048 -Djava.protocol.handler.pkgs=org.apache.catalina.webresources -Dorg.apache.catalina.security.SecurityListener.UMASK=0027 -Dfile.encoding=UTF-8 -Djava.locale.providers=JRE,COMPAT,CLDR -Djava.net.preferIPv4Stack=true -Duser.timezone=GMT -Xms2560m -Xmx2560m -XX:MaxNewSize=1536m -XX:MaxMetaspaceSize=768m -XX:MetaspaceSize=768m -XX:NewSize=1536m -XX:SurvivorRatio=7 -Xms2048m -Xmx4096m -XX:MetaspaceSize=512m -XX:MaxMetaspaceSize=1024m -Dignore.endorsed.dirs= -Dcatalina.base=/opt/liferay/tomcat -Dcatalina.home=/opt/liferay/tomcat -Djava.io.tmpdir=/opt/liferay/tomcat/temp
+2026-03-16 10:23:37.843 WARN  [SystemExecutorServiceUtil-1][DialectDetector:73] Liferay is configured to use Hypersonic as its database. Do NOT use Hypersonic in production. Hypersonic is an embedded database useful for development and demonstration purposes. The database settings can be changed in portal-ext.properties.
+2026-03-16 10:23:37.846 INFO  [SystemExecutorServiceUtil-1][DialectDetector:144] Using dialect com.liferay.portal.dao.orm.hibernate.HSQLDialect for HSQL Database Engine 2.7
+2026-03-16 10:23:37.964 INFO  [main][ModuleFrameworkImpl:1355] Starting initial bundles
+2026-03-16 10:23:38.203 INFO  [main][InterpolationConfigurationPlugin:109] Configured directory for secrets: /opt/liferay/osgi/configs
+2026-03-16 10:23:38.618 INFO  [main][ModuleFrameworkImpl:1645] Started initial bundles
+2026-03-16 10:23:38.620 INFO  [main][ModuleFrameworkImpl:1690] Starting dynamic bundles
+2026-03-16 10:23:40.031 WARN  [Start Level: Equinox Container: 84c1fbe7-8da0-48ad-a731-d156f60e9fe7][SidecarManager:72] Liferay automatically starts a child process of Elasticsearch named sidecar for convenient development and demonstration purposes. Do NOT use sidecar in production. Refer to the documentation for details on the limitations of sidecar and instructions on configuring a remote Elasticsearch connection in the Control Panel.
+2026-03-16 10:23:45.178 INFO  [main][ModuleFrameworkImpl:1713] Started dynamic bundles
+2026-03-16 10:23:45.180 INFO  [main][ModuleFrameworkImpl:1720] Starting web bundles
+2026-03-16 10:23:46.688 INFO  [main][ModuleFrameworkImpl:1774] Started web bundles
+2026-03-16 10:23:46.689 INFO  [main][ModuleFrameworkImpl:283] Navigate to Control Panel > System > Gogo Shell and enter "lb" to see all bundles
+2026-03-16 10:23:48.010 ERROR [main][StartupAction:68] Files [/opt/liferay/tomcat/lib/ext/postgresql-42.6.0.jar] in /opt/liferay/tomcat/lib/ext are no longer read. Move them to /opt/liferay/tomcat/lib or /opt/liferay/tomcat/webapps/ROOT/WEB-INF/shielded-container-lib/.
+2026-03-16 10:23:48.014 INFO  [main][StartupHelperUtil:97] There are no patches installed
+2026-03-16 10:23:48.095 INFO  [main][LoggingTimer:74] Starting com.liferay.portal.events.StartupHelperUtil#initResourceActions
+2026-03-16 10:23:48.142 INFO  [main][LoggingTimer:35] Completed com.liferay.portal.events.StartupHelperUtil#initResourceActions in 47 ms
+2026-03-16 10:23:48.407 INFO  [main][LicenseManager:-1] DXP Development license validation passed
+2026-03-16 10:23:49.136 INFO  [main][AutoDeployDir:152] Auto deploy scanner started for /opt/liferay/deploy
+2026-03-16 10:23:55.068 INFO  [SystemExecutorServiceUtil-11][Sidecar:103] Sidecar Elasticsearch liferay started at 127.0.0.1:9201
+2026-03-16 10:24:04.921 ERROR [SCR Component Actor][PropsHelperUtil:94] Unable to read /opt/liferay/portal-ext.properties
+java.io.FileNotFoundException: /opt/liferay/portal-ext.properties (Is a directory)
+	at java.io.FileInputStream.open0(Native Method) ~[?:?]
+	at java.io.FileInputStream.open(FileInputStream.java:219) ~[?:?]
+	at java.io.FileInputStream.<init>(FileInputStream.java:157) ~[?:?]
+	at com.liferay.portal.properties.swapper.internal.PropsHelperUtil.<clinit>(PropsHelperUtil.java:68) [bundleFile:?]
+	at com.liferay.portal.properties.swapper.internal.DefaultCompanyLogoSwapper.activate(DefaultCompanyLogoSwapper.java:24) [bundleFile:?]
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) ~[?:?]
+	at jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
+	at java.lang.reflect.Method.invoke(Method.java:566) ~[?:?]
+	at org.apache.felix.scr.impl.inject.methods.BaseMethod.invokeMethod(BaseMethod.java:228) [bundleFile:?]
+	at org.apache.felix.scr.impl.inject.methods.BaseMethod.access$500(BaseMethod.java:41) [bundleFile:?]
+	at org.apache.felix.scr.impl.inject.methods.BaseMethod$Resolved.invoke(BaseMethod.java:664) [bundleFile:?]
+	at org.apache.felix.scr.impl.inject.methods.BaseMethod.invoke(BaseMethod.java:510) [bundleFile:?]
+	at org.apache.felix.scr.impl.inject.methods.ActivateMethod.invoke(ActivateMethod.java:310) [bundleFile:?]
+	at org.apache.felix.scr.impl.inject.methods.ActivateMethod.invoke(ActivateMethod.java:300) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.SingleComponentManager.createImplementationObject(SingleComponentManager.java:341) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.SingleComponentManager.createComponent(SingleComponentManager.java:114) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.SingleComponentManager.getService(SingleComponentManager.java:983) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.SingleComponentManager.getServiceInternal(SingleComponentManager.java:956) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.AbstractComponentManager.activateInternal(AbstractComponentManager.java:765) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.AbstractComponentManager.enableInternal(AbstractComponentManager.java:666) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.AbstractComponentManager$1.run(AbstractComponentManager.java:456) [bundleFile:?]
+	at org.apache.felix.scr.impl.ComponentActorThread.run(ComponentActorThread.java:113) [bundleFile:?]
+	at java.lang.Thread.run(Thread.java:829) [?:?]
+2026-03-16 10:24:04.949 ERROR [SCR Component Actor][PropsHelperUtil:94] Unable to read portal-ext.properties
+java.io.FileNotFoundException: portal-ext.properties (Is a directory)
+	at java.io.FileInputStream.open0(Native Method) ~[?:?]
+	at java.io.FileInputStream.open(FileInputStream.java:219) ~[?:?]
+	at java.io.FileInputStream.<init>(FileInputStream.java:157) ~[?:?]
+	at com.liferay.portal.properties.swapper.internal.PropsHelperUtil.<clinit>(PropsHelperUtil.java:68) [bundleFile:?]
+	at com.liferay.portal.properties.swapper.internal.DefaultCompanyLogoSwapper.activate(DefaultCompanyLogoSwapper.java:24) [bundleFile:?]
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) ~[?:?]
+	at jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
+	at java.lang.reflect.Method.invoke(Method.java:566) ~[?:?]
+	at org.apache.felix.scr.impl.inject.methods.BaseMethod.invokeMethod(BaseMethod.java:228) [bundleFile:?]
+	at org.apache.felix.scr.impl.inject.methods.BaseMethod.access$500(BaseMethod.java:41) [bundleFile:?]
+	at org.apache.felix.scr.impl.inject.methods.BaseMethod$Resolved.invoke(BaseMethod.java:664) [bundleFile:?]
+	at org.apache.felix.scr.impl.inject.methods.BaseMethod.invoke(BaseMethod.java:510) [bundleFile:?]
+	at org.apache.felix.scr.impl.inject.methods.ActivateMethod.invoke(ActivateMethod.java:310) [bundleFile:?]
+	at org.apache.felix.scr.impl.inject.methods.ActivateMethod.invoke(ActivateMethod.java:300) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.SingleComponentManager.createImplementationObject(SingleComponentManager.java:341) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.SingleComponentManager.createComponent(SingleComponentManager.java:114) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.SingleComponentManager.getService(SingleComponentManager.java:983) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.SingleComponentManager.getServiceInternal(SingleComponentManager.java:956) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.AbstractComponentManager.activateInternal(AbstractComponentManager.java:765) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.AbstractComponentManager.enableInternal(AbstractComponentManager.java:666) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.AbstractComponentManager$1.run(AbstractComponentManager.java:456) [bundleFile:?]
+	at org.apache.felix.scr.impl.ComponentActorThread.run(ComponentActorThread.java:113) [bundleFile:?]
+	at java.lang.Thread.run(Thread.java:829) [?:?]
+2026-03-16 10:24:07.331 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316102407238AIZPGVWR/admin-theme.war
+2026-03-16 10:24:08.432 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316102407238AIZPGVWR/admin-theme.war copied successfully
+2026-03-16 10:24:09.970 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316102409956DBVPCIKL/classic-theme.war
+2026-03-16 10:24:10.847 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316102409956DBVPCIKL/classic-theme.war copied successfully
+2026-03-16 10:24:11.848 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316102411831QQNLEVRV/dialect-theme.war
+2026-03-16 10:24:12.627 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316102411831QQNLEVRV/dialect-theme.war copied successfully
+2026-03-16 10:24:13.529 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316102413508CDNEVCYN/minium-theme.war
+2026-03-16 10:24:14.304 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316102413508CDNEVCYN/minium-theme.war copied successfully
+2026-03-16 10:24:15.315 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316102415294VEWYHLZP/speedwell-theme.war
+2026-03-16 10:24:16.012 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316102415294VEWYHLZP/speedwell-theme.war copied successfully
+2026-03-16 10:24:23.622 INFO  [http-nio-8080-exec-10][IPGeocoderImpl:137] Use temp file /opt/liferay/tomcat/temp/20260316102423586CUVMFZBS
+2026-03-16 10:47:52.438 INFO  [main][PortalContextLoaderListener:114] JVM arguments: --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.base/java.lang.reflect=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/sun.net.www.protocol.http=ALL-UNNAMED --add-opens=java.base/sun.util.calendar=ALL-UNNAMED --add-opens=jdk.zipfs/jdk.nio.zipfs=ALL-UNNAMED --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.io=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED -Djava.util.logging.config.file=/opt/liferay/tomcat/conf/logging.properties -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager -Djdk.tls.ephemeralDHKeySize=2048 -Djava.protocol.handler.pkgs=org.apache.catalina.webresources -Dorg.apache.catalina.security.SecurityListener.UMASK=0027 -Dfile.encoding=UTF-8 -Djava.locale.providers=JRE,COMPAT,CLDR -Djava.net.preferIPv4Stack=true -Duser.timezone=GMT -Xms2560m -Xmx2560m -XX:MaxNewSize=1536m -XX:MaxMetaspaceSize=768m -XX:MetaspaceSize=768m -XX:NewSize=1536m -XX:SurvivorRatio=7 -Xms2048m -Xmx4096m -XX:MetaspaceSize=512m -XX:MaxMetaspaceSize=1024m -Dignore.endorsed.dirs= -Dcatalina.base=/opt/liferay/tomcat -Dcatalina.home=/opt/liferay/tomcat -Djava.io.tmpdir=/opt/liferay/tomcat/temp
+2026-03-16 10:47:54.955 WARN  [SystemExecutorServiceUtil-1][DialectDetector:73] Liferay is configured to use Hypersonic as its database. Do NOT use Hypersonic in production. Hypersonic is an embedded database useful for development and demonstration purposes. The database settings can be changed in portal-ext.properties.
+2026-03-16 10:47:54.958 INFO  [SystemExecutorServiceUtil-1][DialectDetector:144] Using dialect com.liferay.portal.dao.orm.hibernate.HSQLDialect for HSQL Database Engine 2.7
+2026-03-16 10:47:55.077 INFO  [main][ModuleFrameworkImpl:1355] Starting initial bundles
+2026-03-16 10:47:55.318 INFO  [main][InterpolationConfigurationPlugin:109] Configured directory for secrets: /opt/liferay/osgi/configs
+2026-03-16 10:47:55.688 INFO  [main][ModuleFrameworkImpl:1645] Started initial bundles
+2026-03-16 10:47:55.691 INFO  [main][ModuleFrameworkImpl:1690] Starting dynamic bundles
+2026-03-16 10:47:56.861 WARN  [Start Level: Equinox Container: 32117ce8-d886-4597-9f97-3e2ba9f0efbe][SidecarManager:72] Liferay automatically starts a child process of Elasticsearch named sidecar for convenient development and demonstration purposes. Do NOT use sidecar in production. Refer to the documentation for details on the limitations of sidecar and instructions on configuring a remote Elasticsearch connection in the Control Panel.
+2026-03-16 10:48:02.342 INFO  [main][ModuleFrameworkImpl:1713] Started dynamic bundles
+2026-03-16 10:48:02.344 INFO  [main][ModuleFrameworkImpl:1720] Starting web bundles
+2026-03-16 10:48:04.161 INFO  [main][ModuleFrameworkImpl:1774] Started web bundles
+2026-03-16 10:48:04.162 INFO  [main][ModuleFrameworkImpl:283] Navigate to Control Panel > System > Gogo Shell and enter "lb" to see all bundles
+2026-03-16 10:48:05.586 ERROR [main][StartupAction:68] Files [/opt/liferay/tomcat/lib/ext/postgresql-42.6.0.jar] in /opt/liferay/tomcat/lib/ext are no longer read. Move them to /opt/liferay/tomcat/lib or /opt/liferay/tomcat/webapps/ROOT/WEB-INF/shielded-container-lib/.
+2026-03-16 10:48:05.591 INFO  [main][StartupHelperUtil:97] There are no patches installed
+2026-03-16 10:48:05.671 INFO  [main][LoggingTimer:74] Starting com.liferay.portal.events.StartupHelperUtil#initResourceActions
+2026-03-16 10:48:05.710 INFO  [main][LoggingTimer:35] Completed com.liferay.portal.events.StartupHelperUtil#initResourceActions in 39 ms
+2026-03-16 10:48:05.970 INFO  [main][LicenseManager:-1] DXP Development license validation passed
+2026-03-16 10:48:06.633 INFO  [main][AutoDeployDir:152] Auto deploy scanner started for /opt/liferay/deploy
+2026-03-16 10:48:12.785 INFO  [SystemExecutorServiceUtil-5][Sidecar:103] Sidecar Elasticsearch liferay started at 127.0.0.1:9201
+2026-03-16 10:48:23.534 ERROR [SCR Component Actor][PropsHelperUtil:94] Unable to read /opt/liferay/portal-ext.properties
+java.io.FileNotFoundException: /opt/liferay/portal-ext.properties (Is a directory)
+	at java.io.FileInputStream.open0(Native Method) ~[?:?]
+	at java.io.FileInputStream.open(FileInputStream.java:219) ~[?:?]
+	at java.io.FileInputStream.<init>(FileInputStream.java:157) ~[?:?]
+	at com.liferay.portal.properties.swapper.internal.PropsHelperUtil.<clinit>(PropsHelperUtil.java:68) [bundleFile:?]
+	at com.liferay.portal.properties.swapper.internal.DefaultCompanyLogoSwapper.activate(DefaultCompanyLogoSwapper.java:24) [bundleFile:?]
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) ~[?:?]
+	at jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
+	at java.lang.reflect.Method.invoke(Method.java:566) ~[?:?]
+	at org.apache.felix.scr.impl.inject.methods.BaseMethod.invokeMethod(BaseMethod.java:228) [bundleFile:?]
+	at org.apache.felix.scr.impl.inject.methods.BaseMethod.access$500(BaseMethod.java:41) [bundleFile:?]
+	at org.apache.felix.scr.impl.inject.methods.BaseMethod$Resolved.invoke(BaseMethod.java:664) [bundleFile:?]
+	at org.apache.felix.scr.impl.inject.methods.BaseMethod.invoke(BaseMethod.java:510) [bundleFile:?]
+	at org.apache.felix.scr.impl.inject.methods.ActivateMethod.invoke(ActivateMethod.java:310) [bundleFile:?]
+	at org.apache.felix.scr.impl.inject.methods.ActivateMethod.invoke(ActivateMethod.java:300) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.SingleComponentManager.createImplementationObject(SingleComponentManager.java:341) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.SingleComponentManager.createComponent(SingleComponentManager.java:114) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.SingleComponentManager.getService(SingleComponentManager.java:983) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.SingleComponentManager.getServiceInternal(SingleComponentManager.java:956) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.AbstractComponentManager.activateInternal(AbstractComponentManager.java:765) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.AbstractComponentManager.enableInternal(AbstractComponentManager.java:666) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.AbstractComponentManager$1.run(AbstractComponentManager.java:456) [bundleFile:?]
+	at org.apache.felix.scr.impl.ComponentActorThread.run(ComponentActorThread.java:113) [bundleFile:?]
+	at java.lang.Thread.run(Thread.java:829) [?:?]
+2026-03-16 10:48:23.552 ERROR [SCR Component Actor][PropsHelperUtil:94] Unable to read portal-ext.properties
+java.io.FileNotFoundException: portal-ext.properties (Is a directory)
+	at java.io.FileInputStream.open0(Native Method) ~[?:?]
+	at java.io.FileInputStream.open(FileInputStream.java:219) ~[?:?]
+	at java.io.FileInputStream.<init>(FileInputStream.java:157) ~[?:?]
+	at com.liferay.portal.properties.swapper.internal.PropsHelperUtil.<clinit>(PropsHelperUtil.java:68) [bundleFile:?]
+	at com.liferay.portal.properties.swapper.internal.DefaultCompanyLogoSwapper.activate(DefaultCompanyLogoSwapper.java:24) [bundleFile:?]
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) ~[?:?]
+	at jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
+	at java.lang.reflect.Method.invoke(Method.java:566) ~[?:?]
+	at org.apache.felix.scr.impl.inject.methods.BaseMethod.invokeMethod(BaseMethod.java:228) [bundleFile:?]
+	at org.apache.felix.scr.impl.inject.methods.BaseMethod.access$500(BaseMethod.java:41) [bundleFile:?]
+	at org.apache.felix.scr.impl.inject.methods.BaseMethod$Resolved.invoke(BaseMethod.java:664) [bundleFile:?]
+	at org.apache.felix.scr.impl.inject.methods.BaseMethod.invoke(BaseMethod.java:510) [bundleFile:?]
+	at org.apache.felix.scr.impl.inject.methods.ActivateMethod.invoke(ActivateMethod.java:310) [bundleFile:?]
+	at org.apache.felix.scr.impl.inject.methods.ActivateMethod.invoke(ActivateMethod.java:300) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.SingleComponentManager.createImplementationObject(SingleComponentManager.java:341) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.SingleComponentManager.createComponent(SingleComponentManager.java:114) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.SingleComponentManager.getService(SingleComponentManager.java:983) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.SingleComponentManager.getServiceInternal(SingleComponentManager.java:956) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.AbstractComponentManager.activateInternal(AbstractComponentManager.java:765) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.AbstractComponentManager.enableInternal(AbstractComponentManager.java:666) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.AbstractComponentManager$1.run(AbstractComponentManager.java:456) [bundleFile:?]
+	at org.apache.felix.scr.impl.ComponentActorThread.run(ComponentActorThread.java:113) [bundleFile:?]
+	at java.lang.Thread.run(Thread.java:829) [?:?]
+2026-03-16 10:48:24.732 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316104824633RZTFQMJZ/admin-theme.war
+2026-03-16 10:48:25.931 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316104824633RZTFQMJZ/admin-theme.war copied successfully
+2026-03-16 10:48:27.323 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316104827308KNANEJVO/classic-theme.war
+2026-03-16 10:48:28.363 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316104827308KNANEJVO/classic-theme.war copied successfully
+2026-03-16 10:48:29.366 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316104829348SRJRZJDD/dialect-theme.war
+2026-03-16 10:48:30.340 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316104829348SRJRZJDD/dialect-theme.war copied successfully
+2026-03-16 10:48:31.330 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316104831308SOGZFUGM/minium-theme.war
+2026-03-16 10:48:32.146 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316104831308SOGZFUGM/minium-theme.war copied successfully
+2026-03-16 10:48:33.170 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316104833157FXGGFBTM/speedwell-theme.war
+2026-03-16 10:48:33.876 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316104833157FXGGFBTM/speedwell-theme.war copied successfully
+2026-03-16 11:20:40.650 INFO  [http-nio-8080-exec-9][IPGeocoderImpl:137] Use temp file /opt/liferay/tomcat/temp/20260316112040615MQMFRCFH
+2026-03-16 11:35:40.490 INFO  [main][PortalContextLoaderListener:114] JVM arguments: --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.base/java.lang.reflect=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/sun.net.www.protocol.http=ALL-UNNAMED --add-opens=java.base/sun.util.calendar=ALL-UNNAMED --add-opens=jdk.zipfs/jdk.nio.zipfs=ALL-UNNAMED --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.io=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED -Djava.util.logging.config.file=/opt/liferay/tomcat/conf/logging.properties -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager -Djdk.tls.ephemeralDHKeySize=2048 -Djava.protocol.handler.pkgs=org.apache.catalina.webresources -Dorg.apache.catalina.security.SecurityListener.UMASK=0027 -Dfile.encoding=UTF-8 -Djava.locale.providers=JRE,COMPAT,CLDR -Djava.net.preferIPv4Stack=true -Duser.timezone=GMT -Xms2560m -Xmx2560m -XX:MaxNewSize=1536m -XX:MaxMetaspaceSize=768m -XX:MetaspaceSize=768m -XX:NewSize=1536m -XX:SurvivorRatio=7 -Xms2048m -Xmx4096m -XX:MetaspaceSize=512m -XX:MaxMetaspaceSize=1024m -Dignore.endorsed.dirs= -Dcatalina.base=/opt/liferay/tomcat -Dcatalina.home=/opt/liferay/tomcat -Djava.io.tmpdir=/opt/liferay/tomcat/temp
+2026-03-16 11:35:43.788 WARN  [SystemExecutorServiceUtil-1][DialectDetector:73] Liferay is configured to use Hypersonic as its database. Do NOT use Hypersonic in production. Hypersonic is an embedded database useful for development and demonstration purposes. The database settings can be changed in portal-ext.properties.
+2026-03-16 11:35:43.792 INFO  [SystemExecutorServiceUtil-1][DialectDetector:144] Using dialect com.liferay.portal.dao.orm.hibernate.HSQLDialect for HSQL Database Engine 2.7
+2026-03-16 11:35:43.922 INFO  [main][ModuleFrameworkImpl:1355] Starting initial bundles
+2026-03-16 11:35:44.158 INFO  [main][InterpolationConfigurationPlugin:109] Configured directory for secrets: /opt/liferay/osgi/configs
+2026-03-16 11:35:44.539 INFO  [main][ModuleFrameworkImpl:1645] Started initial bundles
+2026-03-16 11:35:44.542 INFO  [main][ModuleFrameworkImpl:1690] Starting dynamic bundles
+2026-03-16 11:35:45.884 WARN  [Start Level: Equinox Container: 0233df46-906b-46fd-8bed-ec0bcf4b3e21][SidecarManager:72] Liferay automatically starts a child process of Elasticsearch named sidecar for convenient development and demonstration purposes. Do NOT use sidecar in production. Refer to the documentation for details on the limitations of sidecar and instructions on configuring a remote Elasticsearch connection in the Control Panel.
+2026-03-16 11:35:51.045 INFO  [main][ModuleFrameworkImpl:1713] Started dynamic bundles
+2026-03-16 11:35:51.048 INFO  [main][ModuleFrameworkImpl:1720] Starting web bundles
+2026-03-16 11:35:52.788 INFO  [main][ModuleFrameworkImpl:1774] Started web bundles
+2026-03-16 11:35:52.790 INFO  [main][ModuleFrameworkImpl:283] Navigate to Control Panel > System > Gogo Shell and enter "lb" to see all bundles
+2026-03-16 11:35:54.211 ERROR [main][StartupAction:68] Files [/opt/liferay/tomcat/lib/ext/postgresql-42.6.0.jar] in /opt/liferay/tomcat/lib/ext are no longer read. Move them to /opt/liferay/tomcat/lib or /opt/liferay/tomcat/webapps/ROOT/WEB-INF/shielded-container-lib/.
+2026-03-16 11:35:54.215 INFO  [main][StartupHelperUtil:97] There are no patches installed
+2026-03-16 11:35:54.287 INFO  [main][LoggingTimer:74] Starting com.liferay.portal.events.StartupHelperUtil#initResourceActions
+2026-03-16 11:35:54.325 INFO  [main][LoggingTimer:35] Completed com.liferay.portal.events.StartupHelperUtil#initResourceActions in 39 ms
+2026-03-16 11:35:54.569 INFO  [main][LicenseManager:-1] DXP Development license validation passed
+2026-03-16 11:35:55.269 INFO  [main][AutoDeployDir:152] Auto deploy scanner started for /opt/liferay/deploy
+2026-03-16 11:36:01.546 INFO  [SystemExecutorServiceUtil-11][Sidecar:103] Sidecar Elasticsearch liferay started at 127.0.0.1:9201
+2026-03-16 11:36:11.307 ERROR [SCR Component Actor][PropsHelperUtil:94] Unable to read /opt/liferay/portal-ext.properties
+java.io.FileNotFoundException: /opt/liferay/portal-ext.properties (Is a directory)
+	at java.io.FileInputStream.open0(Native Method) ~[?:?]
+	at java.io.FileInputStream.open(FileInputStream.java:219) ~[?:?]
+	at java.io.FileInputStream.<init>(FileInputStream.java:157) ~[?:?]
+	at com.liferay.portal.properties.swapper.internal.PropsHelperUtil.<clinit>(PropsHelperUtil.java:68) [bundleFile:?]
+	at com.liferay.portal.properties.swapper.internal.DefaultCompanyLogoSwapper.activate(DefaultCompanyLogoSwapper.java:24) [bundleFile:?]
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) ~[?:?]
+	at jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
+	at java.lang.reflect.Method.invoke(Method.java:566) ~[?:?]
+	at org.apache.felix.scr.impl.inject.methods.BaseMethod.invokeMethod(BaseMethod.java:228) [bundleFile:?]
+	at org.apache.felix.scr.impl.inject.methods.BaseMethod.access$500(BaseMethod.java:41) [bundleFile:?]
+	at org.apache.felix.scr.impl.inject.methods.BaseMethod$Resolved.invoke(BaseMethod.java:664) [bundleFile:?]
+	at org.apache.felix.scr.impl.inject.methods.BaseMethod.invoke(BaseMethod.java:510) [bundleFile:?]
+	at org.apache.felix.scr.impl.inject.methods.ActivateMethod.invoke(ActivateMethod.java:310) [bundleFile:?]
+	at org.apache.felix.scr.impl.inject.methods.ActivateMethod.invoke(ActivateMethod.java:300) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.SingleComponentManager.createImplementationObject(SingleComponentManager.java:341) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.SingleComponentManager.createComponent(SingleComponentManager.java:114) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.SingleComponentManager.getService(SingleComponentManager.java:983) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.SingleComponentManager.getServiceInternal(SingleComponentManager.java:956) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.AbstractComponentManager.activateInternal(AbstractComponentManager.java:765) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.AbstractComponentManager.enableInternal(AbstractComponentManager.java:666) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.AbstractComponentManager$1.run(AbstractComponentManager.java:456) [bundleFile:?]
+	at org.apache.felix.scr.impl.ComponentActorThread.run(ComponentActorThread.java:113) [bundleFile:?]
+	at java.lang.Thread.run(Thread.java:829) [?:?]
+2026-03-16 11:36:11.326 ERROR [SCR Component Actor][PropsHelperUtil:94] Unable to read portal-ext.properties
+java.io.FileNotFoundException: portal-ext.properties (Is a directory)
+	at java.io.FileInputStream.open0(Native Method) ~[?:?]
+	at java.io.FileInputStream.open(FileInputStream.java:219) ~[?:?]
+	at java.io.FileInputStream.<init>(FileInputStream.java:157) ~[?:?]
+	at com.liferay.portal.properties.swapper.internal.PropsHelperUtil.<clinit>(PropsHelperUtil.java:68) [bundleFile:?]
+	at com.liferay.portal.properties.swapper.internal.DefaultCompanyLogoSwapper.activate(DefaultCompanyLogoSwapper.java:24) [bundleFile:?]
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) ~[?:?]
+	at jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
+	at java.lang.reflect.Method.invoke(Method.java:566) ~[?:?]
+	at org.apache.felix.scr.impl.inject.methods.BaseMethod.invokeMethod(BaseMethod.java:228) [bundleFile:?]
+	at org.apache.felix.scr.impl.inject.methods.BaseMethod.access$500(BaseMethod.java:41) [bundleFile:?]
+	at org.apache.felix.scr.impl.inject.methods.BaseMethod$Resolved.invoke(BaseMethod.java:664) [bundleFile:?]
+	at org.apache.felix.scr.impl.inject.methods.BaseMethod.invoke(BaseMethod.java:510) [bundleFile:?]
+	at org.apache.felix.scr.impl.inject.methods.ActivateMethod.invoke(ActivateMethod.java:310) [bundleFile:?]
+	at org.apache.felix.scr.impl.inject.methods.ActivateMethod.invoke(ActivateMethod.java:300) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.SingleComponentManager.createImplementationObject(SingleComponentManager.java:341) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.SingleComponentManager.createComponent(SingleComponentManager.java:114) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.SingleComponentManager.getService(SingleComponentManager.java:983) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.SingleComponentManager.getServiceInternal(SingleComponentManager.java:956) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.AbstractComponentManager.activateInternal(AbstractComponentManager.java:765) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.AbstractComponentManager.enableInternal(AbstractComponentManager.java:666) [bundleFile:?]
+	at org.apache.felix.scr.impl.manager.AbstractComponentManager$1.run(AbstractComponentManager.java:456) [bundleFile:?]
+	at org.apache.felix.scr.impl.ComponentActorThread.run(ComponentActorThread.java:113) [bundleFile:?]
+	at java.lang.Thread.run(Thread.java:829) [?:?]
+2026-03-16 11:36:13.361 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316113613261DFGMKPKN/admin-theme.war
+2026-03-16 11:36:14.483 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316113613261DFGMKPKN/admin-theme.war copied successfully
+2026-03-16 11:36:16.074 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316113616054LNZGDJQV/classic-theme.war
+2026-03-16 11:36:16.958 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316113616054LNZGDJQV/classic-theme.war copied successfully
+2026-03-16 11:36:17.966 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316113617954FBHCPWBW/dialect-theme.war
+2026-03-16 11:36:18.744 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316113617954FBHCPWBW/dialect-theme.war copied successfully
+2026-03-16 11:36:19.638 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316113619619GZKJTMBG/minium-theme.war
+2026-03-16 11:36:20.411 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316113619619GZKJTMBG/minium-theme.war copied successfully
+2026-03-16 11:36:21.399 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316113621386ZXEOOWDI/speedwell-theme.war
+2026-03-16 11:36:22.134 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316113621386ZXEOOWDI/speedwell-theme.war copied successfully
+2026-03-16 11:36:38.862 INFO  [http-nio-8080-exec-5][IPGeocoderImpl:137] Use temp file /opt/liferay/tomcat/temp/20260316113638829CWHZXJPX
+2026-03-16 11:46:45.529 INFO  [main][PortalContextLoaderListener:114] JVM arguments: --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.base/java.lang.reflect=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/sun.net.www.protocol.http=ALL-UNNAMED --add-opens=java.base/sun.util.calendar=ALL-UNNAMED --add-opens=jdk.zipfs/jdk.nio.zipfs=ALL-UNNAMED --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.io=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED -Djava.util.logging.config.file=/opt/liferay/tomcat/conf/logging.properties -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager -Djdk.tls.ephemeralDHKeySize=2048 -Djava.protocol.handler.pkgs=org.apache.catalina.webresources -Dorg.apache.catalina.security.SecurityListener.UMASK=0027 -Dfile.encoding=UTF-8 -Djava.locale.providers=JRE,COMPAT,CLDR -Djava.net.preferIPv4Stack=true -Duser.timezone=GMT -Xms2560m -Xmx2560m -XX:MaxNewSize=1536m -XX:MaxMetaspaceSize=768m -XX:MetaspaceSize=768m -XX:NewSize=1536m -XX:SurvivorRatio=7 -Xms2048m -Xmx4096m -XX:MetaspaceSize=512m -XX:MaxMetaspaceSize=1024m -Dignore.endorsed.dirs= -Dcatalina.base=/opt/liferay/tomcat -Dcatalina.home=/opt/liferay/tomcat -Djava.io.tmpdir=/opt/liferay/tomcat/temp
+2026-03-16 11:46:54.659 WARN  [SystemExecutorServiceUtil-1][DialectDetector:73] Liferay is configured to use Hypersonic as its database. Do NOT use Hypersonic in production. Hypersonic is an embedded database useful for development and demonstration purposes. The database settings can be changed in portal-ext.properties.
+2026-03-16 11:46:54.662 INFO  [SystemExecutorServiceUtil-1][DialectDetector:144] Using dialect com.liferay.portal.dao.orm.hibernate.HSQLDialect for HSQL Database Engine 2.7
+2026-03-16 11:46:54.769 INFO  [main][ModuleFrameworkImpl:1355] Starting initial bundles
+2026-03-16 11:46:56.044 INFO  [main][InterpolationConfigurationPlugin:109] Configured directory for secrets: /opt/liferay/osgi/configs
+2026-03-16 11:46:56.488 INFO  [main][ModuleFrameworkImpl:1645] Started initial bundles
+2026-03-16 11:46:56.490 INFO  [main][ModuleFrameworkImpl:1690] Starting dynamic bundles
+2026-03-16 11:46:58.254 WARN  [Start Level: Equinox Container: 7c12850e-1f64-4c58-8a9a-2950588fbcb4][SidecarManager:72] Liferay automatically starts a child process of Elasticsearch named sidecar for convenient development and demonstration purposes. Do NOT use sidecar in production. Refer to the documentation for details on the limitations of sidecar and instructions on configuring a remote Elasticsearch connection in the Control Panel.
+2026-03-16 11:47:04.007 INFO  [main][ModuleFrameworkImpl:1713] Started dynamic bundles
+2026-03-16 11:47:04.008 INFO  [main][ModuleFrameworkImpl:1720] Starting web bundles
+2026-03-16 11:47:05.975 INFO  [main][ModuleFrameworkImpl:1774] Started web bundles
+2026-03-16 11:47:05.977 INFO  [main][ModuleFrameworkImpl:283] Navigate to Control Panel > System > Gogo Shell and enter "lb" to see all bundles
+2026-03-16 11:47:07.055 ERROR [main][StartupAction:68] Files [/opt/liferay/tomcat/lib/ext/postgresql-42.6.0.jar] in /opt/liferay/tomcat/lib/ext are no longer read. Move them to /opt/liferay/tomcat/lib or /opt/liferay/tomcat/webapps/ROOT/WEB-INF/shielded-container-lib/.
+2026-03-16 11:47:07.064 INFO  [main][StartupHelperUtil:97] There are no patches installed
+2026-03-16 11:47:07.561 INFO  [main][LoggingTimer:74] Starting com.liferay.portal.events.StartupHelperUtil#initResourceActions
+2026-03-16 11:47:07.619 INFO  [main][LoggingTimer:35] Completed com.liferay.portal.events.StartupHelperUtil#initResourceActions in 58 ms
+2026-03-16 11:47:07.857 INFO  [main][LicenseManager:-1] DXP Development license validation passed
+2026-03-16 11:47:08.379 INFO  [main][AutoDeployDir:152] Auto deploy scanner started for /opt/liferay/deploy
+2026-03-16 11:47:12.531 INFO  [SystemExecutorServiceUtil-9][Sidecar:103] Sidecar Elasticsearch liferay started at 127.0.0.1:9201
+2026-03-16 11:47:21.255 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316114721179JKDTPTOS/admin-theme.war
+2026-03-16 11:47:22.651 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316114721179JKDTPTOS/admin-theme.war copied successfully
+2026-03-16 11:47:24.211 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316114724195DPYPJLXS/classic-theme.war
+2026-03-16 11:47:25.435 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316114724195DPYPJLXS/classic-theme.war copied successfully
+2026-03-16 11:47:26.393 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316114726365UEBOWMEM/dialect-theme.war
+2026-03-16 11:47:27.219 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316114726365UEBOWMEM/dialect-theme.war copied successfully
+2026-03-16 11:47:28.212 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316114728178UNBIDKRA/minium-theme.war
+2026-03-16 11:47:29.198 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316114728178UNBIDKRA/minium-theme.war copied successfully
+2026-03-16 11:47:30.445 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316114730420ZDDPMTPC/speedwell-theme.war
+2026-03-16 11:47:31.314 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316114730420ZDDPMTPC/speedwell-theme.war copied successfully
+2026-03-16 11:49:39.323 INFO  [http-nio-8080-exec-7][IPGeocoderImpl:137] Use temp file /opt/liferay/tomcat/temp/20260316114939292UFUDKGNF
+2026-03-16 12:10:56.059 INFO  [main][PortalContextLoaderListener:114] JVM arguments: --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.base/java.lang.reflect=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/sun.net.www.protocol.http=ALL-UNNAMED --add-opens=java.base/sun.util.calendar=ALL-UNNAMED --add-opens=jdk.zipfs/jdk.nio.zipfs=ALL-UNNAMED --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.io=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED -Djava.util.logging.config.file=/opt/liferay/tomcat/conf/logging.properties -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager -Djdk.tls.ephemeralDHKeySize=2048 -Djava.protocol.handler.pkgs=org.apache.catalina.webresources -Dorg.apache.catalina.security.SecurityListener.UMASK=0027 -Dfile.encoding=UTF-8 -Djava.locale.providers=JRE,COMPAT,CLDR -Djava.net.preferIPv4Stack=true -Duser.timezone=GMT -Xms2560m -Xmx2560m -XX:MaxNewSize=1536m -XX:MaxMetaspaceSize=768m -XX:MetaspaceSize=768m -XX:NewSize=1536m -XX:SurvivorRatio=7 -Xms2048m -Xmx4096m -XX:MetaspaceSize=512m -XX:MaxMetaspaceSize=1024m -Dignore.endorsed.dirs= -Dcatalina.base=/opt/liferay/tomcat -Dcatalina.home=/opt/liferay/tomcat -Djava.io.tmpdir=/opt/liferay/tomcat/temp
+2026-03-16 12:10:58.698 WARN  [SystemExecutorServiceUtil-1][DialectDetector:73] Liferay is configured to use Hypersonic as its database. Do NOT use Hypersonic in production. Hypersonic is an embedded database useful for development and demonstration purposes. The database settings can be changed in portal-ext.properties.
+2026-03-16 12:10:58.701 INFO  [SystemExecutorServiceUtil-1][DialectDetector:144] Using dialect com.liferay.portal.dao.orm.hibernate.HSQLDialect for HSQL Database Engine 2.7
+2026-03-16 12:10:58.814 INFO  [main][ModuleFrameworkImpl:1355] Starting initial bundles
+2026-03-16 12:10:59.013 INFO  [main][InterpolationConfigurationPlugin:109] Configured directory for secrets: /opt/liferay/osgi/configs
+2026-03-16 12:10:59.371 INFO  [main][ModuleFrameworkImpl:1645] Started initial bundles
+2026-03-16 12:10:59.382 INFO  [main][ModuleFrameworkImpl:1690] Starting dynamic bundles
+2026-03-16 12:11:00.569 WARN  [Start Level: Equinox Container: e2aa7935-bccf-48ec-a2c8-5a2c77ff17e4][SidecarManager:72] Liferay automatically starts a child process of Elasticsearch named sidecar for convenient development and demonstration purposes. Do NOT use sidecar in production. Refer to the documentation for details on the limitations of sidecar and instructions on configuring a remote Elasticsearch connection in the Control Panel.
+2026-03-16 12:11:05.928 INFO  [main][ModuleFrameworkImpl:1713] Started dynamic bundles
+2026-03-16 12:11:05.935 INFO  [main][ModuleFrameworkImpl:1720] Starting web bundles
+2026-03-16 12:11:08.127 INFO  [main][ModuleFrameworkImpl:1774] Started web bundles
+2026-03-16 12:11:08.129 INFO  [main][ModuleFrameworkImpl:283] Navigate to Control Panel > System > Gogo Shell and enter "lb" to see all bundles
+2026-03-16 12:11:09.407 ERROR [main][StartupAction:68] Files [/opt/liferay/tomcat/lib/ext/postgresql-42.6.0.jar] in /opt/liferay/tomcat/lib/ext are no longer read. Move them to /opt/liferay/tomcat/lib or /opt/liferay/tomcat/webapps/ROOT/WEB-INF/shielded-container-lib/.
+2026-03-16 12:11:09.412 INFO  [main][StartupHelperUtil:97] There are no patches installed
+2026-03-16 12:11:09.527 INFO  [main][LoggingTimer:74] Starting com.liferay.portal.events.StartupHelperUtil#initResourceActions
+2026-03-16 12:11:09.577 INFO  [main][LoggingTimer:35] Completed com.liferay.portal.events.StartupHelperUtil#initResourceActions in 50 ms
+2026-03-16 12:11:09.826 INFO  [main][LicenseManager:-1] DXP Development license validation passed
+2026-03-16 12:11:10.525 INFO  [main][AutoDeployDir:152] Auto deploy scanner started for /opt/liferay/deploy
+2026-03-16 12:11:17.339 INFO  [SystemExecutorServiceUtil-1][Sidecar:103] Sidecar Elasticsearch liferay started at 127.0.0.1:9201
+2026-03-16 12:11:28.600 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316121128428HCAECMEJ/admin-theme.war
+2026-03-16 12:11:29.742 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316121128428HCAECMEJ/admin-theme.war copied successfully
+2026-03-16 12:11:31.195 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316121131180TZROYVGD/classic-theme.war
+2026-03-16 12:11:32.140 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316121131180TZROYVGD/classic-theme.war copied successfully
+2026-03-16 12:11:33.126 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316121133112EFQTUMJH/dialect-theme.war
+2026-03-16 12:11:34.023 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316121133112EFQTUMJH/dialect-theme.war copied successfully
+2026-03-16 12:11:34.988 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316121134972OCSEHGYY/minium-theme.war
+2026-03-16 12:11:35.722 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316121134972OCSEHGYY/minium-theme.war copied successfully
+2026-03-16 12:11:36.776 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316121136761VBJFBPEN/speedwell-theme.war
+2026-03-16 12:11:37.528 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316121136761VBJFBPEN/speedwell-theme.war copied successfully
+2026-03-16 12:37:26.494 INFO  [main][PortalContextLoaderListener:114] JVM arguments: --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.base/java.lang.reflect=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/sun.net.www.protocol.http=ALL-UNNAMED --add-opens=java.base/sun.util.calendar=ALL-UNNAMED --add-opens=jdk.zipfs/jdk.nio.zipfs=ALL-UNNAMED --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.io=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED -Djava.util.logging.config.file=/opt/liferay/tomcat/conf/logging.properties -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager -Djdk.tls.ephemeralDHKeySize=2048 -Djava.protocol.handler.pkgs=org.apache.catalina.webresources -Dorg.apache.catalina.security.SecurityListener.UMASK=0027 -Dfile.encoding=UTF-8 -Djava.locale.providers=JRE,COMPAT,CLDR -Djava.net.preferIPv4Stack=true -Duser.timezone=GMT -Xms2560m -Xmx2560m -XX:MaxNewSize=1536m -XX:MaxMetaspaceSize=768m -XX:MetaspaceSize=768m -XX:NewSize=1536m -XX:SurvivorRatio=7 -Xms2048m -Xmx4096m -XX:MetaspaceSize=512m -XX:MaxMetaspaceSize=1024m -Dignore.endorsed.dirs= -Dcatalina.base=/opt/liferay/tomcat -Dcatalina.home=/opt/liferay/tomcat -Djava.io.tmpdir=/opt/liferay/tomcat/temp
+2026-03-16 12:37:29.178 WARN  [SystemExecutorServiceUtil-1][DialectDetector:73] Liferay is configured to use Hypersonic as its database. Do NOT use Hypersonic in production. Hypersonic is an embedded database useful for development and demonstration purposes. The database settings can be changed in portal-ext.properties.
+2026-03-16 12:37:29.180 INFO  [SystemExecutorServiceUtil-1][DialectDetector:144] Using dialect com.liferay.portal.dao.orm.hibernate.HSQLDialect for HSQL Database Engine 2.7
+2026-03-16 12:37:29.288 INFO  [main][ModuleFrameworkImpl:1355] Starting initial bundles
+2026-03-16 12:37:29.472 INFO  [main][InterpolationConfigurationPlugin:109] Configured directory for secrets: /opt/liferay/osgi/configs
+2026-03-16 12:37:29.884 INFO  [main][ModuleFrameworkImpl:1645] Started initial bundles
+2026-03-16 12:37:29.893 INFO  [main][ModuleFrameworkImpl:1690] Starting dynamic bundles
+2026-03-16 12:37:31.104 WARN  [Start Level: Equinox Container: 60e6a151-8c89-416c-8115-65f62bb1ddcf][SidecarManager:72] Liferay automatically starts a child process of Elasticsearch named sidecar for convenient development and demonstration purposes. Do NOT use sidecar in production. Refer to the documentation for details on the limitations of sidecar and instructions on configuring a remote Elasticsearch connection in the Control Panel.
+2026-03-16 12:37:35.792 INFO  [main][ModuleFrameworkImpl:1713] Started dynamic bundles
+2026-03-16 12:37:35.794 INFO  [main][ModuleFrameworkImpl:1720] Starting web bundles
+2026-03-16 12:37:37.339 INFO  [main][ModuleFrameworkImpl:1774] Started web bundles
+2026-03-16 12:37:37.341 INFO  [main][ModuleFrameworkImpl:283] Navigate to Control Panel > System > Gogo Shell and enter "lb" to see all bundles
+2026-03-16 12:37:38.450 ERROR [main][StartupAction:68] Files [/opt/liferay/tomcat/lib/ext/postgresql-42.6.0.jar] in /opt/liferay/tomcat/lib/ext are no longer read. Move them to /opt/liferay/tomcat/lib or /opt/liferay/tomcat/webapps/ROOT/WEB-INF/shielded-container-lib/.
+2026-03-16 12:37:38.462 INFO  [main][StartupHelperUtil:97] There are no patches installed
+2026-03-16 12:37:38.668 INFO  [main][LoggingTimer:74] Starting com.liferay.portal.events.StartupHelperUtil#initResourceActions
+2026-03-16 12:37:38.758 INFO  [main][LoggingTimer:35] Completed com.liferay.portal.events.StartupHelperUtil#initResourceActions in 90 ms
+2026-03-16 12:37:39.035 INFO  [main][LicenseManager:-1] DXP Development license validation passed
+2026-03-16 12:37:39.780 INFO  [main][AutoDeployDir:152] Auto deploy scanner started for /opt/liferay/deploy
+2026-03-16 12:37:46.556 INFO  [SystemExecutorServiceUtil-7][Sidecar:103] Sidecar Elasticsearch liferay started at 127.0.0.1:9201
+2026-03-16 12:37:57.673 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316123757573GIQEVUJW/admin-theme.war
+2026-03-16 12:37:58.918 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316123757573GIQEVUJW/admin-theme.war copied successfully
+2026-03-16 12:38:00.411 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316123800395DCVHWNSZ/classic-theme.war
+2026-03-16 12:38:01.470 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316123800395DCVHWNSZ/classic-theme.war copied successfully
+2026-03-16 12:38:02.514 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316123802501MWRNUDMN/dialect-theme.war
+2026-03-16 12:38:03.403 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316123802501MWRNUDMN/dialect-theme.war copied successfully
+2026-03-16 12:38:04.464 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316123804446ANUTNMKY/minium-theme.war
+2026-03-16 12:38:05.260 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316123804446ANUTNMKY/minium-theme.war copied successfully
+2026-03-16 12:38:06.314 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316123806299PFONDBVK/speedwell-theme.war
+2026-03-16 12:38:07.045 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316123806299PFONDBVK/speedwell-theme.war copied successfully
+2026-03-16 12:39:22.938 INFO  [main][PortalContextLoaderListener:114] JVM arguments: --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.base/java.lang.reflect=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/sun.net.www.protocol.http=ALL-UNNAMED --add-opens=java.base/sun.util.calendar=ALL-UNNAMED --add-opens=jdk.zipfs/jdk.nio.zipfs=ALL-UNNAMED --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.io=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED -Djava.util.logging.config.file=/opt/liferay/tomcat/conf/logging.properties -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager -Djdk.tls.ephemeralDHKeySize=2048 -Djava.protocol.handler.pkgs=org.apache.catalina.webresources -Dorg.apache.catalina.security.SecurityListener.UMASK=0027 -Dfile.encoding=UTF-8 -Djava.locale.providers=JRE,COMPAT,CLDR -Djava.net.preferIPv4Stack=true -Duser.timezone=GMT -Xms2560m -Xmx2560m -XX:MaxNewSize=1536m -XX:MaxMetaspaceSize=768m -XX:MetaspaceSize=768m -XX:NewSize=1536m -XX:SurvivorRatio=7 -Xms2048m -Xmx4096m -XX:MetaspaceSize=512m -XX:MaxMetaspaceSize=1024m -Dignore.endorsed.dirs= -Dcatalina.base=/opt/liferay/tomcat -Dcatalina.home=/opt/liferay/tomcat -Djava.io.tmpdir=/opt/liferay/tomcat/temp
+2026-03-16 12:39:31.512 WARN  [SystemExecutorServiceUtil-1][DialectDetector:73] Liferay is configured to use Hypersonic as its database. Do NOT use Hypersonic in production. Hypersonic is an embedded database useful for development and demonstration purposes. The database settings can be changed in portal-ext.properties.
+2026-03-16 12:39:31.515 INFO  [SystemExecutorServiceUtil-1][DialectDetector:144] Using dialect com.liferay.portal.dao.orm.hibernate.HSQLDialect for HSQL Database Engine 2.7
+2026-03-16 12:39:31.617 INFO  [main][ModuleFrameworkImpl:1355] Starting initial bundles
+2026-03-16 12:39:33.502 INFO  [main][InterpolationConfigurationPlugin:109] Configured directory for secrets: /opt/liferay/osgi/configs
+2026-03-16 12:39:33.905 INFO  [main][ModuleFrameworkImpl:1645] Started initial bundles
+2026-03-16 12:39:33.907 INFO  [main][ModuleFrameworkImpl:1690] Starting dynamic bundles
+2026-03-16 12:39:35.693 WARN  [Start Level: Equinox Container: 79b2e1cd-2d53-4cf8-8622-35f77221e80f][SidecarManager:72] Liferay automatically starts a child process of Elasticsearch named sidecar for convenient development and demonstration purposes. Do NOT use sidecar in production. Refer to the documentation for details on the limitations of sidecar and instructions on configuring a remote Elasticsearch connection in the Control Panel.
+2026-03-16 12:39:43.002 INFO  [main][ModuleFrameworkImpl:1713] Started dynamic bundles
+2026-03-16 12:39:43.009 INFO  [main][ModuleFrameworkImpl:1720] Starting web bundles
+2026-03-16 12:39:45.156 INFO  [main][ModuleFrameworkImpl:1774] Started web bundles
+2026-03-16 12:39:45.159 INFO  [main][ModuleFrameworkImpl:283] Navigate to Control Panel > System > Gogo Shell and enter "lb" to see all bundles
+2026-03-16 12:39:46.187 ERROR [main][StartupAction:68] Files [/opt/liferay/tomcat/lib/ext/postgresql-42.6.0.jar] in /opt/liferay/tomcat/lib/ext are no longer read. Move them to /opt/liferay/tomcat/lib or /opt/liferay/tomcat/webapps/ROOT/WEB-INF/shielded-container-lib/.
+2026-03-16 12:39:46.190 INFO  [main][StartupHelperUtil:97] There are no patches installed
+2026-03-16 12:39:46.537 INFO  [main][LoggingTimer:74] Starting com.liferay.portal.events.StartupHelperUtil#initResourceActions
+2026-03-16 12:39:46.581 INFO  [main][LoggingTimer:35] Completed com.liferay.portal.events.StartupHelperUtil#initResourceActions in 45 ms
+2026-03-16 12:39:46.811 INFO  [main][LicenseManager:-1] DXP Development license validation passed
+2026-03-16 12:39:47.275 INFO  [main][AutoDeployDir:152] Auto deploy scanner started for /opt/liferay/deploy
+2026-03-16 12:39:50.612 INFO  [SystemExecutorServiceUtil-1][Sidecar:103] Sidecar Elasticsearch liferay started at 127.0.0.1:9201
+2026-03-16 12:40:00.434 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316124000378UNLXINVR/admin-theme.war
+2026-03-16 12:40:01.424 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316124000378UNLXINVR/admin-theme.war copied successfully
+2026-03-16 12:40:03.275 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316124003260ALFUSBPK/classic-theme.war
+2026-03-16 12:40:04.308 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316124003260ALFUSBPK/classic-theme.war copied successfully
+2026-03-16 12:40:05.273 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316124005259WCQSXQRK/dialect-theme.war
+2026-03-16 12:40:06.039 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316124005259WCQSXQRK/dialect-theme.war copied successfully
+2026-03-16 12:40:07.003 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316124006985BNKMCTUI/minium-theme.war
+2026-03-16 12:40:07.910 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316124006985BNKMCTUI/minium-theme.war copied successfully
+2026-03-16 12:40:09.233 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316124009216RLMIBYRA/speedwell-theme.war
+2026-03-16 12:40:10.011 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316124009216RLMIBYRA/speedwell-theme.war copied successfully
+2026-03-16 13:24:23.115 INFO  [main][PortalContextLoaderListener:114] JVM arguments: --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.base/java.lang.reflect=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/sun.net.www.protocol.http=ALL-UNNAMED --add-opens=java.base/sun.util.calendar=ALL-UNNAMED --add-opens=jdk.zipfs/jdk.nio.zipfs=ALL-UNNAMED --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.io=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED -Djava.util.logging.config.file=/opt/liferay/tomcat/conf/logging.properties -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager -Djdk.tls.ephemeralDHKeySize=2048 -Djava.protocol.handler.pkgs=org.apache.catalina.webresources -Dorg.apache.catalina.security.SecurityListener.UMASK=0027 -Dfile.encoding=UTF-8 -Djava.locale.providers=JRE,COMPAT,CLDR -Djava.net.preferIPv4Stack=true -Duser.timezone=GMT -Xms2560m -Xmx2560m -XX:MaxNewSize=1536m -XX:MaxMetaspaceSize=768m -XX:MetaspaceSize=768m -XX:NewSize=1536m -XX:SurvivorRatio=7 -Xms2048m -Xmx4096m -XX:MetaspaceSize=512m -XX:MaxMetaspaceSize=1024m -Dignore.endorsed.dirs= -Dcatalina.base=/opt/liferay/tomcat -Dcatalina.home=/opt/liferay/tomcat -Djava.io.tmpdir=/opt/liferay/tomcat/temp
+2026-03-16 13:24:26.422 WARN  [SystemExecutorServiceUtil-1][DialectDetector:73] Liferay is configured to use Hypersonic as its database. Do NOT use Hypersonic in production. Hypersonic is an embedded database useful for development and demonstration purposes. The database settings can be changed in portal-ext.properties.
+2026-03-16 13:24:26.425 INFO  [SystemExecutorServiceUtil-1][DialectDetector:144] Using dialect com.liferay.portal.dao.orm.hibernate.HSQLDialect for HSQL Database Engine 2.7
+2026-03-16 13:24:26.551 INFO  [main][ModuleFrameworkImpl:1355] Starting initial bundles
+2026-03-16 13:24:26.792 INFO  [main][InterpolationConfigurationPlugin:109] Configured directory for secrets: /opt/liferay/osgi/configs
+2026-03-16 13:24:27.210 INFO  [main][ModuleFrameworkImpl:1645] Started initial bundles
+2026-03-16 13:24:27.212 INFO  [main][ModuleFrameworkImpl:1690] Starting dynamic bundles
+2026-03-16 13:24:28.612 WARN  [Start Level: Equinox Container: fd89a460-778b-41f3-bcd5-48e0aa6437f1][SidecarManager:72] Liferay automatically starts a child process of Elasticsearch named sidecar for convenient development and demonstration purposes. Do NOT use sidecar in production. Refer to the documentation for details on the limitations of sidecar and instructions on configuring a remote Elasticsearch connection in the Control Panel.
+2026-03-16 13:24:33.984 INFO  [main][ModuleFrameworkImpl:1713] Started dynamic bundles
+2026-03-16 13:24:33.986 INFO  [main][ModuleFrameworkImpl:1720] Starting web bundles
+2026-03-16 13:24:35.539 INFO  [main][ModuleFrameworkImpl:1774] Started web bundles
+2026-03-16 13:24:35.541 INFO  [main][ModuleFrameworkImpl:283] Navigate to Control Panel > System > Gogo Shell and enter "lb" to see all bundles
+2026-03-16 13:24:36.480 ERROR [main][StartupAction:68] Files [/opt/liferay/tomcat/lib/ext/postgresql-42.6.0.jar] in /opt/liferay/tomcat/lib/ext are no longer read. Move them to /opt/liferay/tomcat/lib or /opt/liferay/tomcat/webapps/ROOT/WEB-INF/shielded-container-lib/.
+2026-03-16 13:24:36.488 INFO  [main][StartupHelperUtil:97] There are no patches installed
+2026-03-16 13:24:36.671 INFO  [main][LoggingTimer:74] Starting com.liferay.portal.events.StartupHelperUtil#initResourceActions
+2026-03-16 13:24:36.734 INFO  [main][LoggingTimer:35] Completed com.liferay.portal.events.StartupHelperUtil#initResourceActions in 64 ms
+2026-03-16 13:24:36.994 INFO  [main][LicenseManager:-1] DXP Development license validation passed
+2026-03-16 13:24:37.738 INFO  [main][AutoDeployDir:152] Auto deploy scanner started for /opt/liferay/deploy
+2026-03-16 13:24:43.707 INFO  [SystemExecutorServiceUtil-12][Sidecar:103] Sidecar Elasticsearch liferay started at 127.0.0.1:9201
+2026-03-16 13:24:55.862 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316132455787DHXIMLHQ/admin-theme.war
+2026-03-16 13:24:56.828 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316132455787DHXIMLHQ/admin-theme.war copied successfully
+2026-03-16 13:24:58.494 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316132458467WDVZLPYC/classic-theme.war
+2026-03-16 13:24:59.539 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316132458467WDVZLPYC/classic-theme.war copied successfully
+2026-03-16 13:25:00.657 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316132500642XCPMJVQO/dialect-theme.war
+2026-03-16 13:25:01.516 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316132500642XCPMJVQO/dialect-theme.war copied successfully
+2026-03-16 13:25:02.477 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316132502458XSJYOLLT/minium-theme.war
+2026-03-16 13:25:03.263 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316132502458XSJYOLLT/minium-theme.war copied successfully
+2026-03-16 13:25:04.330 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316132504315ZTINWBPV/speedwell-theme.war
+2026-03-16 13:25:05.054 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316132504315ZTINWBPV/speedwell-theme.war copied successfully
+2026-03-16 13:29:08.688 INFO  [main][PortalContextLoaderListener:114] JVM arguments: --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.base/java.lang.reflect=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/sun.net.www.protocol.http=ALL-UNNAMED --add-opens=java.base/sun.util.calendar=ALL-UNNAMED --add-opens=jdk.zipfs/jdk.nio.zipfs=ALL-UNNAMED --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.io=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED -Djava.util.logging.config.file=/opt/liferay/tomcat/conf/logging.properties -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager -Djdk.tls.ephemeralDHKeySize=2048 -Djava.protocol.handler.pkgs=org.apache.catalina.webresources -Dorg.apache.catalina.security.SecurityListener.UMASK=0027 -Dfile.encoding=UTF-8 -Djava.locale.providers=JRE,COMPAT,CLDR -Djava.net.preferIPv4Stack=true -Duser.timezone=GMT -Xms2560m -Xmx2560m -XX:MaxNewSize=1536m -XX:MaxMetaspaceSize=768m -XX:MetaspaceSize=768m -XX:NewSize=1536m -XX:SurvivorRatio=7 -Xms2048m -Xmx4096m -XX:MetaspaceSize=512m -XX:MaxMetaspaceSize=1024m -Dignore.endorsed.dirs= -Dcatalina.base=/opt/liferay/tomcat -Dcatalina.home=/opt/liferay/tomcat -Djava.io.tmpdir=/opt/liferay/tomcat/temp
+2026-03-16 13:29:11.079 WARN  [SystemExecutorServiceUtil-1][DialectDetector:73] Liferay is configured to use Hypersonic as its database. Do NOT use Hypersonic in production. Hypersonic is an embedded database useful for development and demonstration purposes. The database settings can be changed in portal-ext.properties.
+2026-03-16 13:29:11.082 INFO  [SystemExecutorServiceUtil-1][DialectDetector:144] Using dialect com.liferay.portal.dao.orm.hibernate.HSQLDialect for HSQL Database Engine 2.7
+2026-03-16 13:29:11.179 INFO  [main][ModuleFrameworkImpl:1355] Starting initial bundles
+2026-03-16 13:29:11.378 INFO  [main][InterpolationConfigurationPlugin:109] Configured directory for secrets: /opt/liferay/osgi/configs
+2026-03-16 13:29:11.791 INFO  [main][ModuleFrameworkImpl:1645] Started initial bundles
+2026-03-16 13:29:11.796 INFO  [main][ModuleFrameworkImpl:1690] Starting dynamic bundles
+2026-03-16 13:29:12.906 WARN  [Start Level: Equinox Container: 90b76d3b-5b10-4cfb-a75e-344f65af77f2][SidecarManager:72] Liferay automatically starts a child process of Elasticsearch named sidecar for convenient development and demonstration purposes. Do NOT use sidecar in production. Refer to the documentation for details on the limitations of sidecar and instructions on configuring a remote Elasticsearch connection in the Control Panel.
+2026-03-16 13:29:17.329 INFO  [main][ModuleFrameworkImpl:1713] Started dynamic bundles
+2026-03-16 13:29:17.332 INFO  [main][ModuleFrameworkImpl:1720] Starting web bundles
+2026-03-16 13:29:18.868 INFO  [main][ModuleFrameworkImpl:1774] Started web bundles
+2026-03-16 13:29:18.870 INFO  [main][ModuleFrameworkImpl:283] Navigate to Control Panel > System > Gogo Shell and enter "lb" to see all bundles
+2026-03-16 13:29:19.914 ERROR [main][StartupAction:68] Files [/opt/liferay/tomcat/lib/ext/postgresql-42.6.0.jar] in /opt/liferay/tomcat/lib/ext are no longer read. Move them to /opt/liferay/tomcat/lib or /opt/liferay/tomcat/webapps/ROOT/WEB-INF/shielded-container-lib/.
+2026-03-16 13:29:19.923 INFO  [main][StartupHelperUtil:97] There are no patches installed
+2026-03-16 13:29:20.036 INFO  [main][LoggingTimer:74] Starting com.liferay.portal.events.StartupHelperUtil#initResourceActions
+2026-03-16 13:29:20.106 INFO  [main][LoggingTimer:35] Completed com.liferay.portal.events.StartupHelperUtil#initResourceActions in 70 ms
+2026-03-16 13:29:20.383 INFO  [main][LicenseManager:-1] DXP Development license validation passed
+2026-03-16 13:29:21.029 INFO  [main][AutoDeployDir:152] Auto deploy scanner started for /opt/liferay/deploy
+2026-03-16 13:29:26.810 INFO  [SystemExecutorServiceUtil-7][Sidecar:103] Sidecar Elasticsearch liferay started at 127.0.0.1:9201
+2026-03-16 13:29:39.186 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316132939098KWXNILSW/admin-theme.war
+2026-03-16 13:29:40.275 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316132939098KWXNILSW/admin-theme.war copied successfully
+2026-03-16 13:29:41.693 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316132941681HCDKVZMZ/classic-theme.war
+2026-03-16 13:29:42.689 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316132941681HCDKVZMZ/classic-theme.war copied successfully
+2026-03-16 13:29:43.693 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316132943679UWEXXJXY/dialect-theme.war
+2026-03-16 13:29:44.531 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316132943679UWEXXJXY/dialect-theme.war copied successfully
+2026-03-16 13:29:45.485 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316132945470APECFLXA/minium-theme.war
+2026-03-16 13:29:46.230 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316132945470APECFLXA/minium-theme.war copied successfully
+2026-03-16 13:29:47.216 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316132947205XGZOOREB/speedwell-theme.war
+2026-03-16 13:29:47.923 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316132947205XGZOOREB/speedwell-theme.war copied successfully
+2026-03-16 13:30:09.648 INFO  [main][PortalContextLoaderListener:114] JVM arguments: --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.base/java.lang.reflect=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/sun.net.www.protocol.http=ALL-UNNAMED --add-opens=java.base/sun.util.calendar=ALL-UNNAMED --add-opens=jdk.zipfs/jdk.nio.zipfs=ALL-UNNAMED --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.io=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED -Djava.util.logging.config.file=/opt/liferay/tomcat/conf/logging.properties -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager -Djdk.tls.ephemeralDHKeySize=2048 -Djava.protocol.handler.pkgs=org.apache.catalina.webresources -Dorg.apache.catalina.security.SecurityListener.UMASK=0027 -Dfile.encoding=UTF-8 -Djava.locale.providers=JRE,COMPAT,CLDR -Djava.net.preferIPv4Stack=true -Duser.timezone=GMT -Xms2560m -Xmx2560m -XX:MaxNewSize=1536m -XX:MaxMetaspaceSize=768m -XX:MetaspaceSize=768m -XX:NewSize=1536m -XX:SurvivorRatio=7 -Xms2048m -Xmx4096m -XX:MetaspaceSize=512m -XX:MaxMetaspaceSize=1024m -Dignore.endorsed.dirs= -Dcatalina.base=/opt/liferay/tomcat -Dcatalina.home=/opt/liferay/tomcat -Djava.io.tmpdir=/opt/liferay/tomcat/temp
+2026-03-16 13:30:12.004 WARN  [SystemExecutorServiceUtil-1][DialectDetector:73] Liferay is configured to use Hypersonic as its database. Do NOT use Hypersonic in production. Hypersonic is an embedded database useful for development and demonstration purposes. The database settings can be changed in portal-ext.properties.
+2026-03-16 13:30:12.008 INFO  [SystemExecutorServiceUtil-1][DialectDetector:144] Using dialect com.liferay.portal.dao.orm.hibernate.HSQLDialect for HSQL Database Engine 2.7
+2026-03-16 13:30:12.115 INFO  [main][ModuleFrameworkImpl:1355] Starting initial bundles
+2026-03-16 13:30:12.256 INFO  [main][InterpolationConfigurationPlugin:109] Configured directory for secrets: /opt/liferay/osgi/configs
+2026-03-16 13:30:12.620 INFO  [main][ModuleFrameworkImpl:1645] Started initial bundles
+2026-03-16 13:30:12.624 INFO  [main][ModuleFrameworkImpl:1690] Starting dynamic bundles
+2026-03-16 13:30:13.792 WARN  [Start Level: Equinox Container: bcef06dc-e67f-4c7d-b75b-b5ce9f49e269][SidecarManager:72] Liferay automatically starts a child process of Elasticsearch named sidecar for convenient development and demonstration purposes. Do NOT use sidecar in production. Refer to the documentation for details on the limitations of sidecar and instructions on configuring a remote Elasticsearch connection in the Control Panel.
+2026-03-16 13:30:18.814 INFO  [main][ModuleFrameworkImpl:1713] Started dynamic bundles
+2026-03-16 13:30:18.815 INFO  [main][ModuleFrameworkImpl:1720] Starting web bundles
+2026-03-16 13:30:20.194 INFO  [main][ModuleFrameworkImpl:1774] Started web bundles
+2026-03-16 13:30:20.195 INFO  [main][ModuleFrameworkImpl:283] Navigate to Control Panel > System > Gogo Shell and enter "lb" to see all bundles
+2026-03-16 13:30:21.354 ERROR [main][StartupAction:68] Files [/opt/liferay/tomcat/lib/ext/postgresql-42.6.0.jar] in /opt/liferay/tomcat/lib/ext are no longer read. Move them to /opt/liferay/tomcat/lib or /opt/liferay/tomcat/webapps/ROOT/WEB-INF/shielded-container-lib/.
+2026-03-16 13:30:21.363 INFO  [main][StartupHelperUtil:97] There are no patches installed
+2026-03-16 13:30:21.526 INFO  [main][LoggingTimer:74] Starting com.liferay.portal.events.StartupHelperUtil#initResourceActions
+2026-03-16 13:30:21.583 INFO  [main][LoggingTimer:35] Completed com.liferay.portal.events.StartupHelperUtil#initResourceActions in 58 ms
+2026-03-16 13:30:21.841 INFO  [main][LicenseManager:-1] DXP Development license validation passed
+2026-03-16 13:30:22.531 INFO  [main][AutoDeployDir:152] Auto deploy scanner started for /opt/liferay/deploy
+2026-03-16 13:30:28.189 INFO  [SystemExecutorServiceUtil-8][Sidecar:103] Sidecar Elasticsearch liferay started at 127.0.0.1:9201
+2026-03-16 13:30:40.570 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316133040479KPKGZLNT/admin-theme.war
+2026-03-16 13:30:41.771 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316133040479KPKGZLNT/admin-theme.war copied successfully
+2026-03-16 13:30:43.071 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316133043060DLJNMUOW/classic-theme.war
+2026-03-16 13:30:44.156 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316133043060DLJNMUOW/classic-theme.war copied successfully
+2026-03-16 13:30:45.298 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316133045287ENBNOUZO/dialect-theme.war
+2026-03-16 13:30:46.122 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316133045287ENBNOUZO/dialect-theme.war copied successfully
+2026-03-16 13:30:47.051 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316133047039VGSNCULP/minium-theme.war
+2026-03-16 13:30:47.778 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316133047039VGSNCULP/minium-theme.war copied successfully
+2026-03-16 13:30:48.823 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316133048812MBYEGMTK/speedwell-theme.war
+2026-03-16 13:30:49.527 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316133048812MBYEGMTK/speedwell-theme.war copied successfully
+2026-03-16 13:34:46.033 INFO  [main][PortalContextLoaderListener:114] JVM arguments: --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.base/java.lang.reflect=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/sun.net.www.protocol.http=ALL-UNNAMED --add-opens=java.base/sun.util.calendar=ALL-UNNAMED --add-opens=jdk.zipfs/jdk.nio.zipfs=ALL-UNNAMED --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.io=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED -Djava.util.logging.config.file=/opt/liferay/tomcat/conf/logging.properties -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager -Djdk.tls.ephemeralDHKeySize=2048 -Djava.protocol.handler.pkgs=org.apache.catalina.webresources -Dorg.apache.catalina.security.SecurityListener.UMASK=0027 -Dfile.encoding=UTF-8 -Djava.locale.providers=JRE,COMPAT,CLDR -Djava.net.preferIPv4Stack=true -Duser.timezone=GMT -Xms2560m -Xmx2560m -XX:MaxNewSize=1536m -XX:MaxMetaspaceSize=768m -XX:MetaspaceSize=768m -XX:NewSize=1536m -XX:SurvivorRatio=7 -Xms2048m -Xmx4096m -XX:MetaspaceSize=512m -XX:MaxMetaspaceSize=1024m -Dignore.endorsed.dirs= -Dcatalina.base=/opt/liferay/tomcat -Dcatalina.home=/opt/liferay/tomcat -Djava.io.tmpdir=/opt/liferay/tomcat/temp
+2026-03-16 13:34:48.370 WARN  [SystemExecutorServiceUtil-1][DialectDetector:73] Liferay is configured to use Hypersonic as its database. Do NOT use Hypersonic in production. Hypersonic is an embedded database useful for development and demonstration purposes. The database settings can be changed in portal-ext.properties.
+2026-03-16 13:34:48.373 INFO  [SystemExecutorServiceUtil-1][DialectDetector:144] Using dialect com.liferay.portal.dao.orm.hibernate.HSQLDialect for HSQL Database Engine 2.7
+2026-03-16 13:34:48.473 INFO  [main][ModuleFrameworkImpl:1355] Starting initial bundles
+2026-03-16 13:34:48.644 INFO  [main][InterpolationConfigurationPlugin:109] Configured directory for secrets: /opt/liferay/osgi/configs
+2026-03-16 13:34:49.019 INFO  [main][ModuleFrameworkImpl:1645] Started initial bundles
+2026-03-16 13:34:49.020 INFO  [main][ModuleFrameworkImpl:1690] Starting dynamic bundles
+2026-03-16 13:34:50.222 WARN  [Start Level: Equinox Container: c9cd5fa7-47d7-44db-b745-bcfb99c1736f][SidecarManager:72] Liferay automatically starts a child process of Elasticsearch named sidecar for convenient development and demonstration purposes. Do NOT use sidecar in production. Refer to the documentation for details on the limitations of sidecar and instructions on configuring a remote Elasticsearch connection in the Control Panel.
+2026-03-16 13:34:54.728 INFO  [main][ModuleFrameworkImpl:1713] Started dynamic bundles
+2026-03-16 13:34:54.730 INFO  [main][ModuleFrameworkImpl:1720] Starting web bundles
+2026-03-16 13:34:56.443 INFO  [main][ModuleFrameworkImpl:1774] Started web bundles
+2026-03-16 13:34:56.445 INFO  [main][ModuleFrameworkImpl:283] Navigate to Control Panel > System > Gogo Shell and enter "lb" to see all bundles
+2026-03-16 13:34:57.462 ERROR [main][StartupAction:68] Files [/opt/liferay/tomcat/lib/ext/postgresql-42.6.0.jar] in /opt/liferay/tomcat/lib/ext are no longer read. Move them to /opt/liferay/tomcat/lib or /opt/liferay/tomcat/webapps/ROOT/WEB-INF/shielded-container-lib/.
+2026-03-16 13:34:57.468 INFO  [main][StartupHelperUtil:97] There are no patches installed
+2026-03-16 13:34:57.598 INFO  [main][LoggingTimer:74] Starting com.liferay.portal.events.StartupHelperUtil#initResourceActions
+2026-03-16 13:34:57.682 INFO  [main][LoggingTimer:35] Completed com.liferay.portal.events.StartupHelperUtil#initResourceActions in 83 ms
+2026-03-16 13:34:57.948 INFO  [main][LicenseManager:-1] DXP Development license validation passed
+2026-03-16 13:34:58.593 INFO  [main][AutoDeployDir:152] Auto deploy scanner started for /opt/liferay/deploy
+2026-03-16 13:35:04.427 INFO  [SystemExecutorServiceUtil-7][Sidecar:103] Sidecar Elasticsearch liferay started at 127.0.0.1:9201
+2026-03-16 13:35:16.745 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316133516669YHVWJZXQ/admin-theme.war
+2026-03-16 13:35:18.056 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316133516669YHVWJZXQ/admin-theme.war copied successfully
+2026-03-16 13:35:19.733 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316133519719WHDYGUCG/classic-theme.war
+2026-03-16 13:35:20.783 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316133519719WHDYGUCG/classic-theme.war copied successfully
+2026-03-16 13:35:21.830 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316133521819XSPDYBKX/dialect-theme.war
+2026-03-16 13:35:22.672 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316133521819XSPDYBKX/dialect-theme.war copied successfully
+2026-03-16 13:35:23.737 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316133523723MDOOOIQK/minium-theme.war
+2026-03-16 13:35:24.583 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316133523723MDOOOIQK/minium-theme.war copied successfully
+2026-03-16 13:35:25.655 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260316133525643FXXBGIKG/speedwell-theme.war
+2026-03-16 13:35:26.364 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260316133525643FXXBGIKG/speedwell-theme.war copied successfully
+2026-03-16 14:55:28.736 INFO  [http-nio-8080-exec-9][IPGeocoderImpl:137] Use temp file /opt/liferay/tomcat/temp/20260316145528697JVTOBBGS

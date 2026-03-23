@@ -1,0 +1,8 @@
+{
+  "kty": "RSA",
+  "n": "m7nEOO1oXjZqasKAVG3KPCynIAkS2xsK3JYcKPngF-3Qz_6vIJ1JKE-UHjXVKfPrP25rNEXMnz1UxFJKhXTERXY-z3KfUfz1ogPWDGGnRoWffD_0fHBHZ66tBGa8oy3isuHWsXu7Xi-ExfxbqYKoRVYUHpPt4gpfBehw8eHGEJktjg-aT3xXFHJv3D3Fjc6kzL_HMPBUCo-__jYz0SqWDqHUDcLtGUHhA-reaSgU4JJQb8JDaul4bD8VDp1OwQ347eJhqk6zJ8lnnvbmEBeYBrYFTRYwKsxvhmrNwfjjl6IMTDB2gyGF116ORAoe5_lAYsTenL6mdcQr9y9DbSG1QQ",
+  "e": "AQAB",
+  "alg": "RS256",
+  "use": "sig",
+  "kid": "liferay-key-1"
+}

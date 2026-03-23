@@ -1,0 +1,134 @@
+2026-03-19 04:10:37.933 INFO  [main][PortalContextLoaderListener:114] JVM arguments: --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.base/java.lang.reflect=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/sun.net.www.protocol.http=ALL-UNNAMED --add-opens=java.base/sun.util.calendar=ALL-UNNAMED --add-opens=jdk.zipfs/jdk.nio.zipfs=ALL-UNNAMED --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.io=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED -Djava.util.logging.config.file=/opt/liferay/tomcat/conf/logging.properties -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager -Djdk.tls.ephemeralDHKeySize=2048 -Djava.protocol.handler.pkgs=org.apache.catalina.webresources -Dorg.apache.catalina.security.SecurityListener.UMASK=0027 -Dfile.encoding=UTF-8 -Djava.locale.providers=JRE,COMPAT,CLDR -Djava.net.preferIPv4Stack=true -Duser.timezone=GMT -Xms2560m -Xmx2560m -XX:MaxNewSize=1536m -XX:MaxMetaspaceSize=768m -XX:MetaspaceSize=768m -XX:NewSize=1536m -XX:SurvivorRatio=7 -Xms2048m -Xmx4096m -XX:MetaspaceSize=512m -XX:MaxMetaspaceSize=1024m -Dignore.endorsed.dirs= -Dcatalina.base=/opt/liferay/tomcat -Dcatalina.home=/opt/liferay/tomcat -Djava.io.tmpdir=/opt/liferay/tomcat/temp
+2026-03-19 04:10:40.191 INFO  [SystemExecutorServiceUtil-1][DialectDetector:144] Using dialect org.hibernate.dialect.PostgreSQL10Dialect for PostgreSQL 15.4
+2026-03-19 04:10:41.551 INFO  [main][ModuleFrameworkImpl:1355] Starting initial bundles
+2026-03-19 04:10:41.754 INFO  [main][InterpolationConfigurationPlugin:109] Configured directory for secrets: /opt/liferay/osgi/configs
+2026-03-19 04:10:42.180 INFO  [main][ModuleFrameworkImpl:1645] Started initial bundles
+2026-03-19 04:10:42.182 INFO  [main][ModuleFrameworkImpl:1690] Starting dynamic bundles
+2026-03-19 04:10:43.383 WARN  [Start Level: Equinox Container: 5eeed7af-ee70-4901-8675-aa173114ebee][SidecarManager:72] Liferay automatically starts a child process of Elasticsearch named sidecar for convenient development and demonstration purposes. Do NOT use sidecar in production. Refer to the documentation for details on the limitations of sidecar and instructions on configuring a remote Elasticsearch connection in the Control Panel.
+2026-03-19 04:10:49.648 INFO  [main][ModuleFrameworkImpl:1713] Started dynamic bundles
+2026-03-19 04:10:49.649 INFO  [main][ModuleFrameworkImpl:1720] Starting web bundles
+2026-03-19 04:10:51.448 INFO  [main][ModuleFrameworkImpl:1774] Started web bundles
+2026-03-19 04:10:51.450 INFO  [main][ModuleFrameworkImpl:283] Navigate to Control Panel > System > Gogo Shell and enter "lb" to see all bundles
+2026-03-19 04:10:52.426 INFO  [main][StartupHelperUtil:97] There are no patches installed
+2026-03-19 04:10:52.538 INFO  [main][LoggingTimer:74] Starting com.liferay.portal.events.StartupHelperUtil#initResourceActions
+2026-03-19 04:10:52.585 INFO  [main][LoggingTimer:35] Completed com.liferay.portal.events.StartupHelperUtil#initResourceActions in 46 ms
+2026-03-19 04:10:52.857 INFO  [main][LicenseManager:-1] DXP Development license validation passed
+2026-03-19 04:10:53.531 INFO  [main][AutoDeployDir:152] Auto deploy scanner started for /opt/liferay/deploy
+2026-03-19 04:11:02.557 INFO  [SystemExecutorServiceUtil-10][Sidecar:103] Sidecar Elasticsearch liferay started at 127.0.0.1:9201
+2026-03-19 04:11:16.947 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260319041116759GVDFGQBV/admin-theme.war
+2026-03-19 04:11:18.704 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260319041116759GVDFGQBV/admin-theme.war copied successfully
+2026-03-19 04:11:20.595 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260319041120564RTSDRCLU/classic-theme.war
+2026-03-19 04:11:21.179 INFO  [http-nio-8080-exec-2][IPGeocoderImpl:137] Use temp file /opt/liferay/tomcat/temp/20260319041121132QASUDUBD
+2026-03-19 04:11:21.814 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260319041120564RTSDRCLU/classic-theme.war copied successfully
+2026-03-19 04:11:23.050 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260319041123036QRSXMMEG/dialect-theme.war
+2026-03-19 04:11:23.885 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260319041123036QRSXMMEG/dialect-theme.war copied successfully
+2026-03-19 04:11:25.128 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260319041125109XXZWOWWO/minium-theme.war
+2026-03-19 04:11:25.957 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260319041125109XXZWOWWO/minium-theme.war copied successfully
+2026-03-19 04:11:27.192 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260319041127177IDOTKALO/speedwell-theme.war
+2026-03-19 04:11:28.153 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260319041127177IDOTKALO/speedwell-theme.war copied successfully
+2026-03-19 04:56:31.920 WARN  [http-nio-8080-exec-4][PortalImpl:6025] The client secret must not be null
+java.lang.IllegalArgumentException: The client secret must not be null
+	at com.nimbusds.oauth2.sdk.auth.PlainClientSecret.<init>(PlainClientSecret.java:59) ~[oauth2-oidc-sdk-11.13.jar:11.13]
+	at com.nimbusds.oauth2.sdk.auth.ClientSecretBasic.<init>(ClientSecretBasic.java:75) ~[oauth2-oidc-sdk-11.13.jar:11.13]
+	at com.liferay.portal.security.sso.openid.connect.internal.util.OpenIdConnectTokenRequestUtil._requestOIDCTokens(OpenIdConnectTokenRequestUtil.java:115) ~[bundleFile:?]
+	at com.liferay.portal.security.sso.openid.connect.internal.util.OpenIdConnectTokenRequestUtil.request(OpenIdConnectTokenRequestUtil.java:75) ~[bundleFile:?]
+	at com.liferay.portal.security.sso.openid.connect.internal.OpenIdConnectAuthenticationHandlerImpl.processAuthenticationResponse(OpenIdConnectAuthenticationHandlerImpl.java:134) ~[bundleFile:?]
+	at com.liferay.portal.security.sso.openid.connect.internal.servlet.filter.auto.login.OpenIdConnectAutoLoginFilter.processFilter(OpenIdConnectAutoLoginFilter.java:87) [bundleFile:?]
+	at com.liferay.portal.kernel.servlet.BaseFilter.doFilter(BaseFilter.java:42) [portal-kernel.jar:?]
+	at com.liferay.portal.kernel.servlet.filters.invoker.InvokerFilterChain.processDoFilter(InvokerFilterChain.java:204) [portal-kernel.jar:?]
+	at com.liferay.portal.kernel.servlet.filters.invoker.InvokerFilterChain.doFilter(InvokerFilterChain.java:109) [portal-kernel.jar:?]
+	at com.liferay.portal.kernel.servlet.BaseFilter.processFilter(BaseFilter.java:152) [portal-kernel.jar:?]
+	at com.liferay.portal.servlet.filters.virtualhost.VirtualHostFilter.processFilter(VirtualHostFilter.java:243) [portal-impl.jar:?]
+	at com.liferay.portal.kernel.servlet.BaseFilter.doFilter(BaseFilter.java:42) [portal-kernel.jar:?]
+	at com.liferay.portal.kernel.servlet.filters.invoker.InvokerFilterChain.processDoFilter(InvokerFilterChain.java:204) [portal-kernel.jar:?]
+	at com.liferay.portal.kernel.servlet.filters.invoker.InvokerFilterChain.doFilter(InvokerFilterChain.java:109) [portal-kernel.jar:?]
+	at com.liferay.portal.kernel.servlet.BaseFilter.processFilter(BaseFilter.java:152) [portal-kernel.jar:?]
+	at com.liferay.portal.monitoring.internal.servlet.filter.MonitoringFilter.processFilter(MonitoringFilter.java:116) [bundleFile:?]
+	at com.liferay.portal.kernel.servlet.BaseFilter.doFilter(BaseFilter.java:42) [portal-kernel.jar:?]
+	at com.liferay.portal.kernel.servlet.filters.invoker.InvokerFilterChain.processDoFilter(InvokerFilterChain.java:204) [portal-kernel.jar:?]
+	at com.liferay.portal.kernel.servlet.filters.invoker.InvokerFilterChain.doFilter(InvokerFilterChain.java:109) [portal-kernel.jar:?]
+	at com.liferay.portal.kernel.servlet.filters.invoker.InvokerFilterChain.processDirectCallFilter(InvokerFilterChain.java:189) [portal-kernel.jar:?]
+	at com.liferay.portal.kernel.servlet.filters.invoker.InvokerFilterChain.doFilter(InvokerFilterChain.java:92) [portal-kernel.jar:?]
+	at com.liferay.portal.kernel.servlet.filters.invoker.InvokerFilterChain.processDirectCallFilter(InvokerFilterChain.java:189) [portal-kernel.jar:?]
+	at com.liferay.portal.kernel.servlet.filters.invoker.InvokerFilterChain.doFilter(InvokerFilterChain.java:92) [portal-kernel.jar:?]
+	at org.tuckey.web.filters.urlrewrite.RuleChain.handleRewrite(RuleChain.java:176) [urlrewritefilter-4.0.4.jar:4.0.4]
+	at org.tuckey.web.filters.urlrewrite.RuleChain.doRules(RuleChain.java:145) [urlrewritefilter-4.0.4.jar:4.0.4]
+	at org.tuckey.web.filters.urlrewrite.UrlRewriter.processRequest(UrlRewriter.java:92) [urlrewritefilter-4.0.4.jar:4.0.4]
+	at org.tuckey.web.filters.urlrewrite.UrlRewriteFilter.doFilter(UrlRewriteFilter.java:389) [urlrewritefilter-4.0.4.jar:4.0.4]
+	at com.liferay.portal.url.rewrite.filter.internal.URLRewriteFilter.processFilter(URLRewriteFilter.java:86) [bundleFile:?]
+	at com.liferay.portal.kernel.servlet.BaseFilter.doFilter(BaseFilter.java:42) [portal-kernel.jar:?]
+	at com.liferay.portal.kernel.servlet.filters.invoker.InvokerFilterChain.processDoFilter(InvokerFilterChain.java:204) [portal-kernel.jar:?]
+	at com.liferay.portal.kernel.servlet.filters.invoker.InvokerFilterChain.doFilter(InvokerFilterChain.java:109) [portal-kernel.jar:?]
+	at com.liferay.portal.kernel.servlet.filters.invoker.InvokerFilterChain.processDirectCallFilter(InvokerFilterChain.java:168) [portal-kernel.jar:?]
+	at com.liferay.portal.kernel.servlet.filters.invoker.InvokerFilterChain.doFilter(InvokerFilterChain.java:92) [portal-kernel.jar:?]
+	at com.liferay.portal.kernel.servlet.filters.invoker.InvokerFilterChain.processDirectCallFilter(InvokerFilterChain.java:189) [portal-kernel.jar:?]
+	at com.liferay.portal.kernel.servlet.filters.invoker.InvokerFilterChain.doFilter(InvokerFilterChain.java:92) [portal-kernel.jar:?]
+	at com.liferay.portal.kernel.servlet.filters.invoker.InvokerFilter.doFilter(InvokerFilter.java:109) [portal-kernel.jar:?]
+	at com.liferay.shielded.container.internal.proxy.FilterWrapper.doFilter(FilterWrapper.java:69) [com.liferay.shielded.container.impl.jar:?]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:168) [catalina.jar:9.0.90]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:144) [catalina.jar:9.0.90]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:168) [catalina.jar:9.0.90]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90) [catalina.jar:9.0.90]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:481) [catalina.jar:9.0.90]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:130) [catalina.jar:9.0.90]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) [catalina.jar:9.0.90]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) [catalina.jar:9.0.90]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:346) [catalina.jar:9.0.90]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:388) [tomcat-coyote.jar:9.0.90]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) [tomcat-coyote.jar:9.0.90]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:936) [tomcat-coyote.jar:9.0.90]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1791) [tomcat-coyote.jar:9.0.90]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) [tomcat-coyote.jar:9.0.90]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1190) [tomcat-util.jar:9.0.90]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659) [tomcat-util.jar:9.0.90]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63) [tomcat-util.jar:9.0.90]
+	at java.lang.Thread.run(Thread.java:829) [?:?]
+2026-03-19 04:56:31.973 ERROR [http-nio-8080-exec-4][StatusDisplayContext:83] Error: The client secret must not be null
+2026-03-19 05:20:39.212 ERROR [http-nio-8080-exec-2][ComboServlet:412] Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript
+2026-03-19 05:22:40.375 ERROR [http-nio-8080-exec-1][StatusDisplayContext:83] Error: {"error_description":"invalid_client","error":"invalid_client"}
+2026-03-19 05:32:10.372 ERROR [http-nio-8080-exec-7][ComboServlet:412] Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript
+2026-03-19 05:33:37.808 ERROR [http-nio-8080-exec-4][ComboServlet:412] Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript
+2026-03-19 05:34:07.368 ERROR [http-nio-8080-exec-8][ComboServlet:412] Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript
+2026-03-19 05:36:41.768 ERROR [http-nio-8080-exec-10][ComboServlet:412] Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript
+2026-03-19 05:36:43.571 ERROR [http-nio-8080-exec-6][ComboServlet:412] Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript
+2026-03-19 05:36:46.516 ERROR [http-nio-8080-exec-5][ComboServlet:412] Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript
+2026-03-19 05:36:49.727 ERROR [http-nio-8080-exec-3][ComboServlet:412] Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript
+2026-03-19 05:36:50.039 ERROR [http-nio-8080-exec-2][ComboServlet:412] Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript
+2026-03-19 05:36:50.368 ERROR [http-nio-8080-exec-4][ComboServlet:412] Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript
+2026-03-19 05:36:50.690 ERROR [http-nio-8080-exec-2][ComboServlet:412] Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript
+2026-03-19 05:36:50.993 ERROR [http-nio-8080-exec-5][ComboServlet:412] Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript
+2026-03-19 05:36:51.301 ERROR [http-nio-8080-exec-5][ComboServlet:412] Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript
+2026-03-19 05:36:53.826 ERROR [http-nio-8080-exec-5][ComboServlet:412] Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript
+2026-03-19 05:37:05.239 ERROR [http-nio-8080-exec-8][ComboServlet:412] Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript
+2026-03-19 05:37:08.721 ERROR [http-nio-8080-exec-1][ComboServlet:412] Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript
+2026-03-19 05:37:11.323 ERROR [http-nio-8080-exec-3][ComboServlet:412] Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript
+2026-03-19 05:37:28.731 ERROR [http-nio-8080-exec-4][ComboServlet:412] Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript
+2026-03-19 05:37:29.086 ERROR [http-nio-8080-exec-4][ComboServlet:412] Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript
+2026-03-19 05:37:29.434 ERROR [http-nio-8080-exec-5][ComboServlet:412] Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript
+2026-03-19 05:37:29.782 ERROR [http-nio-8080-exec-1][ComboServlet:412] Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript
+2026-03-19 05:40:03.093 ERROR [http-nio-8080-exec-10][ComboServlet:412] Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript
+2026-03-19 05:40:06.045 ERROR [http-nio-8080-exec-9][ComboServlet:412] Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript
+2026-03-19 05:40:07.219 ERROR [http-nio-8080-exec-4][ComboServlet:412] Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript
+2026-03-19 05:40:09.302 ERROR [http-nio-8080-exec-10][ComboServlet:412] Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript
+2026-03-19 05:40:22.283 ERROR [http-nio-8080-exec-2][ComboServlet:412] Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript
+2026-03-19 05:40:23.094 ERROR [http-nio-8080-exec-9][ComboServlet:412] Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript
+2026-03-19 05:40:24.547 ERROR [http-nio-8080-exec-6][ComboServlet:412] Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript
+2026-03-19 05:40:29.806 ERROR [http-nio-8080-exec-6][ComboServlet:412] Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript
+2026-03-19 05:40:30.817 ERROR [http-nio-8080-exec-10][ComboServlet:412] Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript
+2026-03-19 05:40:36.739 ERROR [http-nio-8080-exec-3][ComboServlet:412] Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript
+2026-03-19 05:40:40.423 ERROR [http-nio-8080-exec-1][ComboServlet:412] Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript
+2026-03-19 05:40:47.355 ERROR [http-nio-8080-exec-10][ComboServlet:412] Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript
+2026-03-19 05:40:48.656 ERROR [http-nio-8080-exec-1][ComboServlet:412] Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript
+2026-03-19 05:40:50.279 ERROR [http-nio-8080-exec-5][ComboServlet:412] Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript
+2026-03-19 05:40:58.879 ERROR [http-nio-8080-exec-6][ComboServlet:412] Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript
+2026-03-19 06:07:33.553 ERROR [http-nio-8080-exec-1][StatusDisplayContext:83] Error: {"error_description":"invalid_client","error":"invalid_client"}
+2026-03-19 06:08:19.040 ERROR [http-nio-8080-exec-2][StatusDisplayContext:83] Error: {"error_description":"invalid_client","error":"invalid_client"}
+2026-03-19 10:29:57.319 ERROR [http-nio-8080-exec-1][StatusDisplayContext:83] Error: Unable to validate tokens for client "liferay": Unexpected JWT issuer: http://localhost:8180/realms/liferay
+2026-03-19 10:34:56.636 ERROR [http-nio-8080-exec-2][StatusDisplayContext:83] Error: {"error_description":"Token verification failed","error":"invalid_token"}
+2026-03-19 10:35:01.630 ERROR [http-nio-8080-exec-4][StatusDisplayContext:83] Error: {"error_description":"Token verification failed","error":"invalid_token"}
+2026-03-19 10:39:36.944 ERROR [http-nio-8080-exec-3][StatusDisplayContext:83] Error: Unable to validate tokens for client "liferay": Unexpected JWT issuer: http://localhost:8180/realms/liferay
+2026-03-19 10:39:52.123 ERROR [http-nio-8080-exec-2][StatusDisplayContext:83] Error: Unable to validate tokens for client "liferay": Unexpected JWT issuer: http://localhost:8180/realms/liferay
+2026-03-19 10:56:25.130 ERROR [http-nio-8080-exec-10][StatusDisplayContext:83] Error: Unable to validate tokens for client "liferay": Unexpected JWT issuer: http://localhost:8180/realms/liferay
+2026-03-19 10:56:31.241 ERROR [http-nio-8080-exec-6][StatusDisplayContext:83] Error: Unable to validate tokens for client "liferay": Unexpected JWT issuer: http://localhost:8180/realms/liferay
+2026-03-19 11:05:32.471 WARN  [liferay/mail-2][MailMessageListener:116] Email test@domain.invalid will be ignored because it is included in mail.send.blacklist
+2026-03-19 11:05:32.475 WARN  [liferay/mail-2][MailMessageListener:42] Skipping email because the sender is not specified

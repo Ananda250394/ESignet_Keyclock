@@ -1,0 +1,3 @@
+2026-03-17 04:08:34.414 INFO  [http-nio-8080-exec-7][IPGeocoderImpl:137] Use temp file /opt/liferay/tomcat/temp/20260317040834381QDUCUSXW
+2026-03-17 05:19:09.293 INFO  [http-nio-8080-exec-7][IPGeocoderImpl:137] Use temp file /opt/liferay/tomcat/temp/20260317051909255BYNCCIBR
+2026-03-17 05:19:09.332 WARN  [http-nio-8080-exec-7][extend_session_jsp:598] Unable to extend the HTTP session

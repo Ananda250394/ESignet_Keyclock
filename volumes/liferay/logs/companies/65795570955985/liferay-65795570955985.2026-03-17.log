@@ -1,0 +1,65 @@
+2026-03-17 05:39:41.352 WARN  [liferay/mail-2][MailMessageListener:116] Email test@domain.invalid will be ignored because it is included in mail.send.blacklist
+2026-03-17 05:39:41.352 WARN  [liferay/mail-3][MailMessageListener:116] Email test@domain.invalid will be ignored because it is included in mail.send.blacklist
+2026-03-17 05:39:41.378 WARN  [liferay/mail-2][MailMessageListener:42] Skipping email because the sender is not specified
+2026-03-17 05:39:41.378 WARN  [liferay/mail-3][MailMessageListener:42] Skipping email because the sender is not specified
+2026-03-17 05:41:27.792 INFO  [http-nio-8080-exec-3][BundleSiteInitializer:520] Initializing com.liferay.site.initializer.welcome for group 20117
+2026-03-17 05:41:27.808 INFO  [http-nio-8080-exec-3][BundleSiteInitializer:5576] Invoking addSiteConfiguration took 2 ms
+2026-03-17 05:41:27.810 INFO  [http-nio-8080-exec-3][BundleSiteInitializer:5576] Invoking addOrUpdateSAPEntries took 1 ms
+2026-03-17 05:41:27.872 INFO  [http-nio-8080-exec-3][BundleSiteInitializer:5576] Invoking addAccountGroups took 60 ms
+2026-03-17 05:41:27.873 INFO  [http-nio-8080-exec-3][BundleSiteInitializer:5576] Invoking addOrUpdateExpandoColumns took 0 ms
+2026-03-17 05:41:27.879 INFO  [http-nio-8080-exec-3][BundleSiteInitializer:5576] Invoking addOrUpdateDataDefinitions took 5 ms
+2026-03-17 05:41:27.881 INFO  [http-nio-8080-exec-3][BundleSiteInitializer:5576] Invoking addOrUpdateKnowledgeBaseArticles took 0 ms
+2026-03-17 05:41:27.883 INFO  [http-nio-8080-exec-3][BundleSiteInitializer:5576] Invoking addAccounts took 1 ms
+2026-03-17 05:41:27.884 INFO  [http-nio-8080-exec-3][BundleSiteInitializer:5576] Invoking addOrUpdateDepotEntries took 0 ms
+2026-03-17 05:41:27.886 INFO  [http-nio-8080-exec-3][BundleSiteInitializer:5576] Invoking addOrUpdateOrganizations took 0 ms
+2026-03-17 05:41:27.887 INFO  [http-nio-8080-exec-3][BundleSiteInitializer:5576] Invoking addSiteSettings took 0 ms
+2026-03-17 05:41:27.889 INFO  [http-nio-8080-exec-3][BundleSiteInitializer:5576] Invoking addStyleBookEntries took 0 ms
+2026-03-17 05:41:27.891 INFO  [http-nio-8080-exec-3][BundleSiteInitializer:5576] Invoking addOrUpdateObjectFolders took 1 ms
+2026-03-17 05:41:27.893 INFO  [http-nio-8080-exec-3][BundleSiteInitializer:5576] Invoking addOrUpdateListTypeDefinitions took 0 ms
+2026-03-17 05:41:27.895 INFO  [http-nio-8080-exec-3][BundleSiteInitializer:5576] Invoking setPLOEntries took 0 ms
+2026-03-17 05:41:27.897 INFO  [http-nio-8080-exec-3][BundleSiteInitializer:5576] Invoking addAccountGroupAssignments took 0 ms
+2026-03-17 05:41:27.903 INFO  [http-nio-8080-exec-3][BundleSiteInitializer:5576] Invoking addOrUpdateRoles took 5 ms
+2026-03-17 05:41:27.906 INFO  [http-nio-8080-exec-3][BundleSiteInitializer:5576] Invoking addOrUpdateUserGroups took 0 ms
+2026-03-17 05:41:27.908 INFO  [http-nio-8080-exec-3][BundleSiteInitializer:5576] Invoking addOrUpdateDDMStructures took 0 ms
+2026-03-17 05:41:27.909 INFO  [http-nio-8080-exec-3][BundleSiteInitializer:5576] Invoking addWorkflowDefinitions took 0 ms
+2026-03-17 05:41:27.913 INFO  [http-nio-8080-exec-3][BundleSiteInitializer:5576] Invoking addOrUpdateTaxonomyVocabularies took 1 ms
+2026-03-17 05:41:27.915 INFO  [http-nio-8080-exec-3][BundleSiteInitializer:5576] Invoking addPortletSettings took 0 ms
+2026-03-17 05:41:27.916 INFO  [http-nio-8080-exec-3][BundleSiteInitializer:5576] Invoking addAccountsOrganizations took 0 ms
+2026-03-17 05:41:29.396 INFO  [http-nio-8080-exec-3][BundleSiteInitializer:5576] Invoking addOrUpdateLayouts took 1478 ms
+2026-03-17 05:41:29.398 INFO  [http-nio-8080-exec-3][BundleSiteInitializer:5576] Invoking addKeywords took 1 ms
+2026-03-17 05:41:29.400 INFO  [http-nio-8080-exec-3][BundleSiteInitializer:5576] Invoking addOrUpdateSXPBlueprint took 1 ms
+2026-03-17 05:41:34.944 INFO  [http-nio-8080-exec-3][BundleSiteInitializer:5576] Invoking addOrUpdateDocuments took 5542 ms
+2026-03-17 05:41:34.948 INFO  [http-nio-8080-exec-3][BundleSiteInitializer:5576] Invoking addOrUpdateClientExtensionEntries took 3 ms
+2026-03-17 05:41:34.950 INFO  [http-nio-8080-exec-3][BundleSiteInitializer:5576] Invoking addOrUpdateBlogPostings took 0 ms
+2026-03-17 05:41:34.952 INFO  [http-nio-8080-exec-3][BundleSiteInitializer:5576] Invoking addOrUpdateAssetLinkEntries took 0 ms
+2026-03-17 05:41:34.953 INFO  [http-nio-8080-exec-3][BundleSiteInitializer:5576] Invoking addFragmentEntries took 0 ms
+2026-03-17 05:41:34.969 INFO  [http-nio-8080-exec-3][BundleSiteInitializer:5576] Invoking updateLayoutSets took 14 ms
+2026-03-17 05:41:34.970 INFO  [http-nio-8080-exec-3][BundleSiteInitializer:5576] Invoking addUserAccounts took 0 ms
+2026-03-17 05:41:34.978 INFO  [http-nio-8080-exec-3][BundleSiteInitializer:5576] Invoking addObjectDefinitions took 6 ms
+2026-03-17 05:41:34.979 INFO  [http-nio-8080-exec-3][BundleSiteInitializer:5576] Invoking addOrUpdateObjectRelationships took 0 ms
+2026-03-17 05:41:34.981 INFO  [http-nio-8080-exec-3][BundleSiteInitializer:5576] Invoking addRolesAssignments took 1 ms
+2026-03-17 05:41:34.982 INFO  [http-nio-8080-exec-3][BundleSiteInitializer:5576] Invoking addOrUpdateSegmentsEntries took 0 ms
+2026-03-17 05:41:34.984 INFO  [http-nio-8080-exec-3][BundleSiteInitializer:5576] Invoking addUserRoles took 0 ms
+2026-03-17 05:41:34.986 INFO  [http-nio-8080-exec-3][BundleSiteInitializer:5576] Invoking addOrUpdateObjectFields took 0 ms
+2026-03-17 05:41:34.987 INFO  [http-nio-8080-exec-3][BundleSiteInitializer:5576] Invoking publishObjectDefinitions took 0 ms
+2026-03-17 05:41:34.988 INFO  [http-nio-8080-exec-3][BundleSiteInitializer:5576] Invoking addOrUpdateAccountEntryRestrictions took 0 ms
+2026-03-17 05:41:35.064 INFO  [http-nio-8080-exec-3][BundleSiteInitializer:5576] Invoking addOrUpdateDDMTemplates took 74 ms
+2026-03-17 05:41:35.065 INFO  [http-nio-8080-exec-3][BundleSiteInitializer:5576] Invoking addOrUpdateObjectActions took 0 ms
+2026-03-17 05:41:35.066 INFO  [http-nio-8080-exec-3][BundleSiteInitializer:5576] Invoking addOrUpdateNotificationTemplates took 0 ms
+2026-03-17 05:41:35.067 INFO  [http-nio-8080-exec-3][BundleSiteInitializer:5576] Invoking addAssetListEntries took 0 ms
+2026-03-17 05:41:35.069 INFO  [http-nio-8080-exec-3][BundleSiteInitializer:5576] Invoking addOrUpdateObjectEntries took 0 ms
+2026-03-17 05:41:35.070 INFO  [http-nio-8080-exec-3][BundleSiteInitializer:5576] Invoking addOrUpdateJournalArticles took 0 ms
+2026-03-17 05:41:35.071 INFO  [http-nio-8080-exec-3][BundleSiteInitializer:5576] Invoking addCPDefinitions took 1 ms
+2026-03-17 05:41:37.568 INFO  [http-nio-8080-exec-3][BundleSiteInitializer:5576] Invoking addLayoutUtilityPageEntries took 2496 ms
+2026-03-17 05:41:37.570 INFO  [http-nio-8080-exec-3][BundleSiteInitializer:5576] Invoking addLayoutPageTemplates took 0 ms
+2026-03-17 05:41:39.569 INFO  [http-nio-8080-exec-3][BundleSiteInitializer:5576] Invoking addOrUpdateLayoutsContent took 1997 ms
+2026-03-17 05:41:39.570 INFO  [http-nio-8080-exec-3][BundleSiteInitializer:5576] Invoking addExpandoValues took 0 ms
+2026-03-17 05:41:39.571 INFO  [http-nio-8080-exec-3][BundleSiteInitializer:5576] Invoking addSegmentsExperiences took 1 ms
+2026-03-17 05:41:39.572 INFO  [http-nio-8080-exec-3][BundleSiteInitializer:5576] Invoking addOrUpdateResourcePermissions took 0 ms
+2026-03-17 05:41:39.573 INFO  [http-nio-8080-exec-3][BundleSiteInitializer:538] Initialized com.liferay.site.initializer.welcome for group 20117 in 11782 ms
+2026-03-17 07:12:11.072 INFO  [http-nio-8080-exec-3][IPGeocoderImpl:137] Use temp file /opt/liferay/tomcat/temp/20260317071211034KMNXDRHS
+2026-03-17 07:13:36.925 WARN  [liferay/mail-2][MailMessageListener:116] Email test@domain.invalid will be ignored because it is included in mail.send.blacklist
+2026-03-17 07:13:36.927 WARN  [liferay/mail-2][MailMessageListener:42] Skipping email because the sender is not specified
+2026-03-17 07:16:46.426 INFO  [http-nio-8080-exec-8][IPGeocoderImpl:137] Use temp file /opt/liferay/tomcat/temp/20260317071646394SKHTAWEM
+2026-03-17 07:33:25.098 INFO  [http-nio-8080-exec-10][IPGeocoderImpl:137] Use temp file /opt/liferay/tomcat/temp/20260317073325068CJAFXJCW
+2026-03-17 08:58:09.715 WARN  [http-nio-8080-exec-8][SecurityPortletContainerWrapper:460] User 0 is not allowed to serve resource for http://localhost:8080/home on com_liferay_product_navigation_personal_menu_web_internal_portlet_PersonalMenuPortlet: User 0 must have ACCESS permission for Personal Menu com_liferay_product_navigation_personal_menu_web_internal_portlet_PersonalMenuPortlet 

@@ -1,0 +1,447 @@
+<log4j:event logger="com.liferay.portal.spring.context.PortalContextLoaderListener" timestamp="1773893437933" level="INFO" thread="main">
+<log4j:message><![CDATA[JVM arguments: --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.base/java.lang.reflect=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/sun.net.www.protocol.http=ALL-UNNAMED --add-opens=java.base/sun.util.calendar=ALL-UNNAMED --add-opens=jdk.zipfs/jdk.nio.zipfs=ALL-UNNAMED --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.io=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED -Djava.util.logging.config.file=/opt/liferay/tomcat/conf/logging.properties -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager -Djdk.tls.ephemeralDHKeySize=2048 -Djava.protocol.handler.pkgs=org.apache.catalina.webresources -Dorg.apache.catalina.security.SecurityListener.UMASK=0027 -Dfile.encoding=UTF-8 -Djava.locale.providers=JRE,COMPAT,CLDR -Djava.net.preferIPv4Stack=true -Duser.timezone=GMT -Xms2560m -Xmx2560m -XX:MaxNewSize=1536m -XX:MaxMetaspaceSize=768m -XX:MetaspaceSize=768m -XX:NewSize=1536m -XX:SurvivorRatio=7 -Xms2048m -Xmx4096m -XX:MetaspaceSize=512m -XX:MaxMetaspaceSize=1024m -Dignore.endorsed.dirs= -Dcatalina.base=/opt/liferay/tomcat -Dcatalina.home=/opt/liferay/tomcat -Djava.io.tmpdir=/opt/liferay/tomcat/temp]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.kernel.log.LogWrapper" method="info" file="LogWrapper.java" line="114"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.spring.hibernate.DialectDetector" timestamp="1773893440191" level="INFO" thread="SystemExecutorServiceUtil-1">
+<log4j:message><![CDATA[Using dialect org.hibernate.dialect.PostgreSQL10Dialect for PostgreSQL 15.4]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.spring.hibernate.DialectDetector" method="getDialect" file="DialectDetector.java" line="144"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.bootstrap.ModuleFrameworkImpl" timestamp="1773893441551" level="INFO" thread="main">
+<log4j:message><![CDATA[Starting initial bundles]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.bootstrap.ModuleFrameworkImpl" method="_setUpInitialBundles" file="ModuleFrameworkImpl.java" line="1355"/>
+</log4j:event>
+
+<log4j:event logger="org.apache.felix.configadmin.plugin.interpolation.InterpolationConfigurationPlugin" timestamp="1773893441754" level="INFO" thread="main">
+<log4j:message><![CDATA[Configured directory for secrets: /opt/liferay/osgi/configs]]></log4j:message>
+<log4j:locationInfo class="org.apache.felix.configadmin.plugin.interpolation.InterpolationConfigurationPlugin" method="&lt;init&gt;" file="InterpolationConfigurationPlugin.java" line="109"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.bootstrap.ModuleFrameworkImpl" timestamp="1773893442180" level="INFO" thread="main">
+<log4j:message><![CDATA[Started initial bundles]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.bootstrap.ModuleFrameworkImpl" method="_setUpInitialBundles" file="ModuleFrameworkImpl.java" line="1645"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.bootstrap.ModuleFrameworkImpl" timestamp="1773893442182" level="INFO" thread="main">
+<log4j:message><![CDATA[Starting dynamic bundles]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.bootstrap.ModuleFrameworkImpl" method="_startDynamicBundles" file="ModuleFrameworkImpl.java" line="1690"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.search.elasticsearch7.internal.sidecar.SidecarManager" timestamp="1773893443383" level="WARN" thread="Start Level: Equinox Container: 5eeed7af-ee70-4901-8675-aa173114ebee">
+<log4j:message><![CDATA[Liferay automatically starts a child process of Elasticsearch named sidecar for convenient development and demonstration purposes. Do NOT use sidecar in production. Refer to the documentation for details on the limitations of sidecar and instructions on configuring a remote Elasticsearch connection in the Control Panel.]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.search.elasticsearch7.internal.sidecar.SidecarManager" method="applyConfigurations" file="SidecarManager.java" line="72"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.bootstrap.ModuleFrameworkImpl" timestamp="1773893449648" level="INFO" thread="main">
+<log4j:message><![CDATA[Started dynamic bundles]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.bootstrap.ModuleFrameworkImpl" method="_startDynamicBundles" file="ModuleFrameworkImpl.java" line="1713"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.bootstrap.ModuleFrameworkImpl" timestamp="1773893449649" level="INFO" thread="main">
+<log4j:message><![CDATA[Starting web bundles]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.bootstrap.ModuleFrameworkImpl" method="_startDynamicBundles" file="ModuleFrameworkImpl.java" line="1720"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.bootstrap.ModuleFrameworkImpl" timestamp="1773893451448" level="INFO" thread="main">
+<log4j:message><![CDATA[Started web bundles]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.bootstrap.ModuleFrameworkImpl" method="_startDynamicBundles" file="ModuleFrameworkImpl.java" line="1774"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.bootstrap.ModuleFrameworkImpl" timestamp="1773893451450" level="INFO" thread="main">
+<log4j:message><![CDATA[Navigate to Control Panel > System > Gogo Shell and enter "lb" to see all bundles]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.bootstrap.ModuleFrameworkImpl" method="startFramework" file="ModuleFrameworkImpl.java" line="283"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.events.StartupHelperUtil" timestamp="1773893452426" level="INFO" thread="main">
+<log4j:message><![CDATA[There are no patches installed]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.events.StartupHelperUtil" method="printPatchLevel" file="StartupHelperUtil.java" line="97"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.kernel.util.LoggingTimer" timestamp="1773893452538" level="INFO" thread="main">
+<log4j:message><![CDATA[Starting com.liferay.portal.events.StartupHelperUtil#initResourceActions]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.kernel.util.LoggingTimer" method="&lt;init&gt;" file="LoggingTimer.java" line="74"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.kernel.util.LoggingTimer" timestamp="1773893452585" level="INFO" thread="main">
+<log4j:message><![CDATA[Completed com.liferay.portal.events.StartupHelperUtil#initResourceActions in 46 ms]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.kernel.util.LoggingTimer" method="close" file="LoggingTimer.java" line="35"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.license.LicenseManager" timestamp="1773893452857" level="INFO" thread="main">
+<log4j:message><![CDATA[DXP Development license validation passed]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.license.LicenseManager" method="a" file="null" line="-1"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.kernel.deploy.auto.AutoDeployDir" timestamp="1773893453531" level="INFO" thread="main">
+<log4j:message><![CDATA[Auto deploy scanner started for /opt/liferay/deploy]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.kernel.deploy.auto.AutoDeployDir" method="start" file="AutoDeployDir.java" line="152"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.search.elasticsearch7.internal.sidecar.Sidecar" timestamp="1773893462557" level="INFO" thread="SystemExecutorServiceUtil-10">
+<log4j:message><![CDATA[Sidecar Elasticsearch liferay started at 127.0.0.1:9201]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.search.elasticsearch7.internal.sidecar.Sidecar" method="start" file="Sidecar.java" line="103"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.kernel.deploy.auto.BaseAutoDeployListener" timestamp="1773893476947" level="INFO" thread="fileinstall-directory-watcher">
+<log4j:message><![CDATA[Copying themes for /opt/liferay/tomcat/temp/20260319041116759GVDFGQBV/admin-theme.war]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.kernel.deploy.auto.BaseAutoDeployListener" method="deploy" file="BaseAutoDeployListener.java" line="34"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.kernel.deploy.auto.BaseAutoDeployListener" timestamp="1773893478704" level="INFO" thread="fileinstall-directory-watcher">
+<log4j:message><![CDATA[Themes for /opt/liferay/tomcat/temp/20260319041116759GVDFGQBV/admin-theme.war copied successfully]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.kernel.deploy.auto.BaseAutoDeployListener" method="deploy" file="BaseAutoDeployListener.java" line="41"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.kernel.deploy.auto.BaseAutoDeployListener" timestamp="1773893480595" level="INFO" thread="fileinstall-directory-watcher">
+<log4j:message><![CDATA[Copying themes for /opt/liferay/tomcat/temp/20260319041120564RTSDRCLU/classic-theme.war]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.kernel.deploy.auto.BaseAutoDeployListener" method="deploy" file="BaseAutoDeployListener.java" line="34"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.ip.geocoder.internal.IPGeocoderImpl" timestamp="1773893481179" level="INFO" thread="http-nio-8080-exec-2">
+<log4j:message><![CDATA[Use temp file /opt/liferay/tomcat/temp/20260319041121132QASUDUBD]]></log4j:message>
+<log4j:locationInfo class="com.liferay.ip.geocoder.internal.IPGeocoderImpl" method="_getFile" file="IPGeocoderImpl.java" line="137"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.kernel.deploy.auto.BaseAutoDeployListener" timestamp="1773893481814" level="INFO" thread="fileinstall-directory-watcher">
+<log4j:message><![CDATA[Themes for /opt/liferay/tomcat/temp/20260319041120564RTSDRCLU/classic-theme.war copied successfully]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.kernel.deploy.auto.BaseAutoDeployListener" method="deploy" file="BaseAutoDeployListener.java" line="41"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.kernel.deploy.auto.BaseAutoDeployListener" timestamp="1773893483050" level="INFO" thread="fileinstall-directory-watcher">
+<log4j:message><![CDATA[Copying themes for /opt/liferay/tomcat/temp/20260319041123036QRSXMMEG/dialect-theme.war]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.kernel.deploy.auto.BaseAutoDeployListener" method="deploy" file="BaseAutoDeployListener.java" line="34"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.kernel.deploy.auto.BaseAutoDeployListener" timestamp="1773893483885" level="INFO" thread="fileinstall-directory-watcher">
+<log4j:message><![CDATA[Themes for /opt/liferay/tomcat/temp/20260319041123036QRSXMMEG/dialect-theme.war copied successfully]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.kernel.deploy.auto.BaseAutoDeployListener" method="deploy" file="BaseAutoDeployListener.java" line="41"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.kernel.deploy.auto.BaseAutoDeployListener" timestamp="1773893485128" level="INFO" thread="fileinstall-directory-watcher">
+<log4j:message><![CDATA[Copying themes for /opt/liferay/tomcat/temp/20260319041125109XXZWOWWO/minium-theme.war]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.kernel.deploy.auto.BaseAutoDeployListener" method="deploy" file="BaseAutoDeployListener.java" line="34"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.kernel.deploy.auto.BaseAutoDeployListener" timestamp="1773893485957" level="INFO" thread="fileinstall-directory-watcher">
+<log4j:message><![CDATA[Themes for /opt/liferay/tomcat/temp/20260319041125109XXZWOWWO/minium-theme.war copied successfully]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.kernel.deploy.auto.BaseAutoDeployListener" method="deploy" file="BaseAutoDeployListener.java" line="41"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.kernel.deploy.auto.BaseAutoDeployListener" timestamp="1773893487192" level="INFO" thread="fileinstall-directory-watcher">
+<log4j:message><![CDATA[Copying themes for /opt/liferay/tomcat/temp/20260319041127177IDOTKALO/speedwell-theme.war]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.kernel.deploy.auto.BaseAutoDeployListener" method="deploy" file="BaseAutoDeployListener.java" line="34"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.kernel.deploy.auto.BaseAutoDeployListener" timestamp="1773893488153" level="INFO" thread="fileinstall-directory-watcher">
+<log4j:message><![CDATA[Themes for /opt/liferay/tomcat/temp/20260319041127177IDOTKALO/speedwell-theme.war copied successfully]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.kernel.deploy.auto.BaseAutoDeployListener" method="deploy" file="BaseAutoDeployListener.java" line="41"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.util.PortalImpl" timestamp="1773896191920" level="WARN" thread="http-nio-8080-exec-4">
+<log4j:message><![CDATA[The client secret must not be null]]></log4j:message>
+<log4j:throwable><![CDATA[java.lang.IllegalArgumentException: The client secret must not be null
+	at com.nimbusds.oauth2.sdk.auth.PlainClientSecret.<init>(PlainClientSecret.java:59)
+	at com.nimbusds.oauth2.sdk.auth.ClientSecretBasic.<init>(ClientSecretBasic.java:75)
+	at com.liferay.portal.security.sso.openid.connect.internal.util.OpenIdConnectTokenRequestUtil._requestOIDCTokens(OpenIdConnectTokenRequestUtil.java:115)
+	at com.liferay.portal.security.sso.openid.connect.internal.util.OpenIdConnectTokenRequestUtil.request(OpenIdConnectTokenRequestUtil.java:75)
+	at com.liferay.portal.security.sso.openid.connect.internal.OpenIdConnectAuthenticationHandlerImpl.processAuthenticationResponse(OpenIdConnectAuthenticationHandlerImpl.java:134)
+	at com.liferay.portal.security.sso.openid.connect.internal.servlet.filter.auto.login.OpenIdConnectAutoLoginFilter.processFilter(OpenIdConnectAutoLoginFilter.java:87)
+	at com.liferay.portal.kernel.servlet.BaseFilter.doFilter(BaseFilter.java:42)
+	at com.liferay.portal.kernel.servlet.filters.invoker.InvokerFilterChain.processDoFilter(InvokerFilterChain.java:204)
+	at com.liferay.portal.kernel.servlet.filters.invoker.InvokerFilterChain.doFilter(InvokerFilterChain.java:109)
+	at com.liferay.portal.kernel.servlet.BaseFilter.processFilter(BaseFilter.java:152)
+	at com.liferay.portal.servlet.filters.virtualhost.VirtualHostFilter.processFilter(VirtualHostFilter.java:243)
+	at com.liferay.portal.kernel.servlet.BaseFilter.doFilter(BaseFilter.java:42)
+	at com.liferay.portal.kernel.servlet.filters.invoker.InvokerFilterChain.processDoFilter(InvokerFilterChain.java:204)
+	at com.liferay.portal.kernel.servlet.filters.invoker.InvokerFilterChain.doFilter(InvokerFilterChain.java:109)
+	at com.liferay.portal.kernel.servlet.BaseFilter.processFilter(BaseFilter.java:152)
+	at com.liferay.portal.monitoring.internal.servlet.filter.MonitoringFilter.processFilter(MonitoringFilter.java:116)
+	at com.liferay.portal.kernel.servlet.BaseFilter.doFilter(BaseFilter.java:42)
+	at com.liferay.portal.kernel.servlet.filters.invoker.InvokerFilterChain.processDoFilter(InvokerFilterChain.java:204)
+	at com.liferay.portal.kernel.servlet.filters.invoker.InvokerFilterChain.doFilter(InvokerFilterChain.java:109)
+	at com.liferay.portal.kernel.servlet.filters.invoker.InvokerFilterChain.processDirectCallFilter(InvokerFilterChain.java:189)
+	at com.liferay.portal.kernel.servlet.filters.invoker.InvokerFilterChain.doFilter(InvokerFilterChain.java:92)
+	at com.liferay.portal.kernel.servlet.filters.invoker.InvokerFilterChain.processDirectCallFilter(InvokerFilterChain.java:189)
+	at com.liferay.portal.kernel.servlet.filters.invoker.InvokerFilterChain.doFilter(InvokerFilterChain.java:92)
+	at org.tuckey.web.filters.urlrewrite.RuleChain.handleRewrite(RuleChain.java:176)
+	at org.tuckey.web.filters.urlrewrite.RuleChain.doRules(RuleChain.java:145)
+	at org.tuckey.web.filters.urlrewrite.UrlRewriter.processRequest(UrlRewriter.java:92)
+	at org.tuckey.web.filters.urlrewrite.UrlRewriteFilter.doFilter(UrlRewriteFilter.java:389)
+	at com.liferay.portal.url.rewrite.filter.internal.URLRewriteFilter.processFilter(URLRewriteFilter.java:86)
+	at com.liferay.portal.kernel.servlet.BaseFilter.doFilter(BaseFilter.java:42)
+	at com.liferay.portal.kernel.servlet.filters.invoker.InvokerFilterChain.processDoFilter(InvokerFilterChain.java:204)
+	at com.liferay.portal.kernel.servlet.filters.invoker.InvokerFilterChain.doFilter(InvokerFilterChain.java:109)
+	at com.liferay.portal.kernel.servlet.filters.invoker.InvokerFilterChain.processDirectCallFilter(InvokerFilterChain.java:168)
+	at com.liferay.portal.kernel.servlet.filters.invoker.InvokerFilterChain.doFilter(InvokerFilterChain.java:92)
+	at com.liferay.portal.kernel.servlet.filters.invoker.InvokerFilterChain.processDirectCallFilter(InvokerFilterChain.java:189)
+	at com.liferay.portal.kernel.servlet.filters.invoker.InvokerFilterChain.doFilter(InvokerFilterChain.java:92)
+	at com.liferay.portal.kernel.servlet.filters.invoker.InvokerFilter.doFilter(InvokerFilter.java:109)
+	at com.liferay.shielded.container.internal.proxy.FilterWrapper.doFilter(FilterWrapper.java:69)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:168)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:144)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:168)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:481)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:130)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:346)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:388)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:936)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1791)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1190)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:829)
+]]></log4j:throwable>
+<log4j:locationInfo class="com.liferay.portal.util.PortalImpl" method="sendError" file="PortalImpl.java" line="6025"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.layout.utility.page.status.internal.display.context.StatusDisplayContext" timestamp="1773896191973" level="ERROR" thread="http-nio-8080-exec-4">
+<log4j:message><![CDATA[Error: The client secret must not be null]]></log4j:message>
+<log4j:locationInfo class="com.liferay.layout.utility.page.status.internal.display.context.StatusDisplayContext" method="logSessionErrors" file="StatusDisplayContext.java" line="83"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.servlet.ComboServlet" timestamp="1773897639212" level="ERROR" thread="http-nio-8080-exec-2">
+<log4j:message><![CDATA[Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.servlet.ComboServlet" method="getResourceContent" file="ComboServlet.java" line="412"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.layout.utility.page.status.internal.display.context.StatusDisplayContext" timestamp="1773897760375" level="ERROR" thread="http-nio-8080-exec-1">
+<log4j:message><![CDATA[Error: {"error_description":"invalid_client","error":"invalid_client"}]]></log4j:message>
+<log4j:locationInfo class="com.liferay.layout.utility.page.status.internal.display.context.StatusDisplayContext" method="logSessionErrors" file="StatusDisplayContext.java" line="83"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.servlet.ComboServlet" timestamp="1773898330372" level="ERROR" thread="http-nio-8080-exec-7">
+<log4j:message><![CDATA[Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.servlet.ComboServlet" method="getResourceContent" file="ComboServlet.java" line="412"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.servlet.ComboServlet" timestamp="1773898417808" level="ERROR" thread="http-nio-8080-exec-4">
+<log4j:message><![CDATA[Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.servlet.ComboServlet" method="getResourceContent" file="ComboServlet.java" line="412"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.servlet.ComboServlet" timestamp="1773898447368" level="ERROR" thread="http-nio-8080-exec-8">
+<log4j:message><![CDATA[Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.servlet.ComboServlet" method="getResourceContent" file="ComboServlet.java" line="412"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.servlet.ComboServlet" timestamp="1773898601768" level="ERROR" thread="http-nio-8080-exec-10">
+<log4j:message><![CDATA[Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.servlet.ComboServlet" method="getResourceContent" file="ComboServlet.java" line="412"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.servlet.ComboServlet" timestamp="1773898603571" level="ERROR" thread="http-nio-8080-exec-6">
+<log4j:message><![CDATA[Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.servlet.ComboServlet" method="getResourceContent" file="ComboServlet.java" line="412"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.servlet.ComboServlet" timestamp="1773898606516" level="ERROR" thread="http-nio-8080-exec-5">
+<log4j:message><![CDATA[Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.servlet.ComboServlet" method="getResourceContent" file="ComboServlet.java" line="412"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.servlet.ComboServlet" timestamp="1773898609727" level="ERROR" thread="http-nio-8080-exec-3">
+<log4j:message><![CDATA[Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.servlet.ComboServlet" method="getResourceContent" file="ComboServlet.java" line="412"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.servlet.ComboServlet" timestamp="1773898610039" level="ERROR" thread="http-nio-8080-exec-2">
+<log4j:message><![CDATA[Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.servlet.ComboServlet" method="getResourceContent" file="ComboServlet.java" line="412"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.servlet.ComboServlet" timestamp="1773898610368" level="ERROR" thread="http-nio-8080-exec-4">
+<log4j:message><![CDATA[Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.servlet.ComboServlet" method="getResourceContent" file="ComboServlet.java" line="412"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.servlet.ComboServlet" timestamp="1773898610690" level="ERROR" thread="http-nio-8080-exec-2">
+<log4j:message><![CDATA[Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.servlet.ComboServlet" method="getResourceContent" file="ComboServlet.java" line="412"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.servlet.ComboServlet" timestamp="1773898610993" level="ERROR" thread="http-nio-8080-exec-5">
+<log4j:message><![CDATA[Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.servlet.ComboServlet" method="getResourceContent" file="ComboServlet.java" line="412"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.servlet.ComboServlet" timestamp="1773898611301" level="ERROR" thread="http-nio-8080-exec-5">
+<log4j:message><![CDATA[Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.servlet.ComboServlet" method="getResourceContent" file="ComboServlet.java" line="412"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.servlet.ComboServlet" timestamp="1773898613826" level="ERROR" thread="http-nio-8080-exec-5">
+<log4j:message><![CDATA[Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.servlet.ComboServlet" method="getResourceContent" file="ComboServlet.java" line="412"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.servlet.ComboServlet" timestamp="1773898625239" level="ERROR" thread="http-nio-8080-exec-8">
+<log4j:message><![CDATA[Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.servlet.ComboServlet" method="getResourceContent" file="ComboServlet.java" line="412"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.servlet.ComboServlet" timestamp="1773898628721" level="ERROR" thread="http-nio-8080-exec-1">
+<log4j:message><![CDATA[Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.servlet.ComboServlet" method="getResourceContent" file="ComboServlet.java" line="412"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.servlet.ComboServlet" timestamp="1773898631323" level="ERROR" thread="http-nio-8080-exec-3">
+<log4j:message><![CDATA[Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.servlet.ComboServlet" method="getResourceContent" file="ComboServlet.java" line="412"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.servlet.ComboServlet" timestamp="1773898648731" level="ERROR" thread="http-nio-8080-exec-4">
+<log4j:message><![CDATA[Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.servlet.ComboServlet" method="getResourceContent" file="ComboServlet.java" line="412"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.servlet.ComboServlet" timestamp="1773898649086" level="ERROR" thread="http-nio-8080-exec-4">
+<log4j:message><![CDATA[Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.servlet.ComboServlet" method="getResourceContent" file="ComboServlet.java" line="412"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.servlet.ComboServlet" timestamp="1773898649434" level="ERROR" thread="http-nio-8080-exec-5">
+<log4j:message><![CDATA[Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.servlet.ComboServlet" method="getResourceContent" file="ComboServlet.java" line="412"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.servlet.ComboServlet" timestamp="1773898649782" level="ERROR" thread="http-nio-8080-exec-1">
+<log4j:message><![CDATA[Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.servlet.ComboServlet" method="getResourceContent" file="ComboServlet.java" line="412"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.servlet.ComboServlet" timestamp="1773898803093" level="ERROR" thread="http-nio-8080-exec-10">
+<log4j:message><![CDATA[Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.servlet.ComboServlet" method="getResourceContent" file="ComboServlet.java" line="412"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.servlet.ComboServlet" timestamp="1773898806045" level="ERROR" thread="http-nio-8080-exec-9">
+<log4j:message><![CDATA[Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.servlet.ComboServlet" method="getResourceContent" file="ComboServlet.java" line="412"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.servlet.ComboServlet" timestamp="1773898807219" level="ERROR" thread="http-nio-8080-exec-4">
+<log4j:message><![CDATA[Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.servlet.ComboServlet" method="getResourceContent" file="ComboServlet.java" line="412"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.servlet.ComboServlet" timestamp="1773898809302" level="ERROR" thread="http-nio-8080-exec-10">
+<log4j:message><![CDATA[Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.servlet.ComboServlet" method="getResourceContent" file="ComboServlet.java" line="412"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.servlet.ComboServlet" timestamp="1773898822283" level="ERROR" thread="http-nio-8080-exec-2">
+<log4j:message><![CDATA[Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.servlet.ComboServlet" method="getResourceContent" file="ComboServlet.java" line="412"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.servlet.ComboServlet" timestamp="1773898823094" level="ERROR" thread="http-nio-8080-exec-9">
+<log4j:message><![CDATA[Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.servlet.ComboServlet" method="getResourceContent" file="ComboServlet.java" line="412"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.servlet.ComboServlet" timestamp="1773898824547" level="ERROR" thread="http-nio-8080-exec-6">
+<log4j:message><![CDATA[Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.servlet.ComboServlet" method="getResourceContent" file="ComboServlet.java" line="412"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.servlet.ComboServlet" timestamp="1773898829806" level="ERROR" thread="http-nio-8080-exec-6">
+<log4j:message><![CDATA[Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.servlet.ComboServlet" method="getResourceContent" file="ComboServlet.java" line="412"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.servlet.ComboServlet" timestamp="1773898830817" level="ERROR" thread="http-nio-8080-exec-10">
+<log4j:message><![CDATA[Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.servlet.ComboServlet" method="getResourceContent" file="ComboServlet.java" line="412"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.servlet.ComboServlet" timestamp="1773898836739" level="ERROR" thread="http-nio-8080-exec-3">
+<log4j:message><![CDATA[Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.servlet.ComboServlet" method="getResourceContent" file="ComboServlet.java" line="412"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.servlet.ComboServlet" timestamp="1773898840423" level="ERROR" thread="http-nio-8080-exec-1">
+<log4j:message><![CDATA[Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.servlet.ComboServlet" method="getResourceContent" file="ComboServlet.java" line="412"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.servlet.ComboServlet" timestamp="1773898847355" level="ERROR" thread="http-nio-8080-exec-10">
+<log4j:message><![CDATA[Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.servlet.ComboServlet" method="getResourceContent" file="ComboServlet.java" line="412"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.servlet.ComboServlet" timestamp="1773898848656" level="ERROR" thread="http-nio-8080-exec-1">
+<log4j:message><![CDATA[Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.servlet.ComboServlet" method="getResourceContent" file="ComboServlet.java" line="412"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.servlet.ComboServlet" timestamp="1773898850279" level="ERROR" thread="http-nio-8080-exec-5">
+<log4j:message><![CDATA[Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.servlet.ComboServlet" method="getResourceContent" file="ComboServlet.java" line="412"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.portal.servlet.ComboServlet" timestamp="1773898858879" level="ERROR" thread="http-nio-8080-exec-6">
+<log4j:message><![CDATA[Skip com_liferay_oauth_client_admin_web_internal_portlet_OAuthClientAdminPortlet:/o/oauth-client-admin-web/css/main.css because its content type is not CSS or JavaScript]]></log4j:message>
+<log4j:locationInfo class="com.liferay.portal.servlet.ComboServlet" method="getResourceContent" file="ComboServlet.java" line="412"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.layout.utility.page.status.internal.display.context.StatusDisplayContext" timestamp="1773900453553" level="ERROR" thread="http-nio-8080-exec-1">
+<log4j:message><![CDATA[Error: {"error_description":"invalid_client","error":"invalid_client"}]]></log4j:message>
+<log4j:locationInfo class="com.liferay.layout.utility.page.status.internal.display.context.StatusDisplayContext" method="logSessionErrors" file="StatusDisplayContext.java" line="83"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.layout.utility.page.status.internal.display.context.StatusDisplayContext" timestamp="1773900499040" level="ERROR" thread="http-nio-8080-exec-2">
+<log4j:message><![CDATA[Error: {"error_description":"invalid_client","error":"invalid_client"}]]></log4j:message>
+<log4j:locationInfo class="com.liferay.layout.utility.page.status.internal.display.context.StatusDisplayContext" method="logSessionErrors" file="StatusDisplayContext.java" line="83"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.layout.utility.page.status.internal.display.context.StatusDisplayContext" timestamp="1773916197319" level="ERROR" thread="http-nio-8080-exec-1">
+<log4j:message><![CDATA[Error: Unable to validate tokens for client "liferay": Unexpected JWT issuer: http://localhost:8180/realms/liferay]]></log4j:message>
+<log4j:locationInfo class="com.liferay.layout.utility.page.status.internal.display.context.StatusDisplayContext" method="logSessionErrors" file="StatusDisplayContext.java" line="83"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.layout.utility.page.status.internal.display.context.StatusDisplayContext" timestamp="1773916496636" level="ERROR" thread="http-nio-8080-exec-2">
+<log4j:message><![CDATA[Error: {"error_description":"Token verification failed","error":"invalid_token"}]]></log4j:message>
+<log4j:locationInfo class="com.liferay.layout.utility.page.status.internal.display.context.StatusDisplayContext" method="logSessionErrors" file="StatusDisplayContext.java" line="83"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.layout.utility.page.status.internal.display.context.StatusDisplayContext" timestamp="1773916501630" level="ERROR" thread="http-nio-8080-exec-4">
+<log4j:message><![CDATA[Error: {"error_description":"Token verification failed","error":"invalid_token"}]]></log4j:message>
+<log4j:locationInfo class="com.liferay.layout.utility.page.status.internal.display.context.StatusDisplayContext" method="logSessionErrors" file="StatusDisplayContext.java" line="83"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.layout.utility.page.status.internal.display.context.StatusDisplayContext" timestamp="1773916776944" level="ERROR" thread="http-nio-8080-exec-3">
+<log4j:message><![CDATA[Error: Unable to validate tokens for client "liferay": Unexpected JWT issuer: http://localhost:8180/realms/liferay]]></log4j:message>
+<log4j:locationInfo class="com.liferay.layout.utility.page.status.internal.display.context.StatusDisplayContext" method="logSessionErrors" file="StatusDisplayContext.java" line="83"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.layout.utility.page.status.internal.display.context.StatusDisplayContext" timestamp="1773916792123" level="ERROR" thread="http-nio-8080-exec-2">
+<log4j:message><![CDATA[Error: Unable to validate tokens for client "liferay": Unexpected JWT issuer: http://localhost:8180/realms/liferay]]></log4j:message>
+<log4j:locationInfo class="com.liferay.layout.utility.page.status.internal.display.context.StatusDisplayContext" method="logSessionErrors" file="StatusDisplayContext.java" line="83"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.layout.utility.page.status.internal.display.context.StatusDisplayContext" timestamp="1773917785130" level="ERROR" thread="http-nio-8080-exec-10">
+<log4j:message><![CDATA[Error: Unable to validate tokens for client "liferay": Unexpected JWT issuer: http://localhost:8180/realms/liferay]]></log4j:message>
+<log4j:locationInfo class="com.liferay.layout.utility.page.status.internal.display.context.StatusDisplayContext" method="logSessionErrors" file="StatusDisplayContext.java" line="83"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.layout.utility.page.status.internal.display.context.StatusDisplayContext" timestamp="1773917791241" level="ERROR" thread="http-nio-8080-exec-6">
+<log4j:message><![CDATA[Error: Unable to validate tokens for client "liferay": Unexpected JWT issuer: http://localhost:8180/realms/liferay]]></log4j:message>
+<log4j:locationInfo class="com.liferay.layout.utility.page.status.internal.display.context.StatusDisplayContext" method="logSessionErrors" file="StatusDisplayContext.java" line="83"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.mail.messaging.MailMessageListener" timestamp="1773918332471" level="WARN" thread="liferay/mail-2">
+<log4j:message><![CDATA[Email test@domain.invalid will be ignored because it is included in mail.send.blacklist]]></log4j:message>
+<log4j:locationInfo class="com.liferay.mail.messaging.MailMessageListener" method="filterInternetAddress" file="MailMessageListener.java" line="116"/>
+</log4j:event>
+
+<log4j:event logger="com.liferay.mail.messaging.MailMessageListener" timestamp="1773918332475" level="WARN" thread="liferay/mail-2">
+<log4j:message><![CDATA[Skipping email because the sender is not specified]]></log4j:message>
+<log4j:locationInfo class="com.liferay.mail.messaging.MailMessageListener" method="doMailMessage" file="MailMessageListener.java" line="42"/>
+</log4j:event>
+

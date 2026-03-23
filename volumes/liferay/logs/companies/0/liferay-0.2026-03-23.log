@@ -1,0 +1,27 @@
+2026-03-23 04:09:27.864 INFO  [main][PortalContextLoaderListener:114] JVM arguments: --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.base/java.lang.reflect=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/sun.net.www.protocol.http=ALL-UNNAMED --add-opens=java.base/sun.util.calendar=ALL-UNNAMED --add-opens=jdk.zipfs/jdk.nio.zipfs=ALL-UNNAMED --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.io=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED -Djava.util.logging.config.file=/opt/liferay/tomcat/conf/logging.properties -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager -Djdk.tls.ephemeralDHKeySize=2048 -Djava.protocol.handler.pkgs=org.apache.catalina.webresources -Dorg.apache.catalina.security.SecurityListener.UMASK=0027 -Dfile.encoding=UTF-8 -Djava.locale.providers=JRE,COMPAT,CLDR -Djava.net.preferIPv4Stack=true -Duser.timezone=GMT -Xms2560m -Xmx2560m -XX:MaxNewSize=1536m -XX:MaxMetaspaceSize=768m -XX:MetaspaceSize=768m -XX:NewSize=1536m -XX:SurvivorRatio=7 -Xms2048m -Xmx4096m -XX:MetaspaceSize=512m -XX:MaxMetaspaceSize=1024m -Dignore.endorsed.dirs= -Dcatalina.base=/opt/liferay/tomcat -Dcatalina.home=/opt/liferay/tomcat -Djava.io.tmpdir=/opt/liferay/tomcat/temp
+2026-03-23 04:09:30.288 INFO  [SystemExecutorServiceUtil-1][DialectDetector:144] Using dialect org.hibernate.dialect.PostgreSQL10Dialect for PostgreSQL 15.4
+2026-03-23 04:09:32.298 INFO  [main][ModuleFrameworkImpl:1355] Starting initial bundles
+2026-03-23 04:09:32.838 INFO  [main][InterpolationConfigurationPlugin:109] Configured directory for secrets: /opt/liferay/osgi/configs
+2026-03-23 04:09:33.900 INFO  [main][ModuleFrameworkImpl:1645] Started initial bundles
+2026-03-23 04:09:33.902 INFO  [main][ModuleFrameworkImpl:1690] Starting dynamic bundles
+2026-03-23 04:09:35.835 WARN  [Start Level: Equinox Container: e6c1c161-fe51-4eb9-a476-e9ab90d661a1][SidecarManager:72] Liferay automatically starts a child process of Elasticsearch named sidecar for convenient development and demonstration purposes. Do NOT use sidecar in production. Refer to the documentation for details on the limitations of sidecar and instructions on configuring a remote Elasticsearch connection in the Control Panel.
+2026-03-23 04:09:42.878 INFO  [main][ModuleFrameworkImpl:1713] Started dynamic bundles
+2026-03-23 04:09:42.879 INFO  [main][ModuleFrameworkImpl:1720] Starting web bundles
+2026-03-23 04:09:44.805 INFO  [main][ModuleFrameworkImpl:1774] Started web bundles
+2026-03-23 04:09:44.807 INFO  [main][ModuleFrameworkImpl:283] Navigate to Control Panel > System > Gogo Shell and enter "lb" to see all bundles
+2026-03-23 04:09:46.204 INFO  [main][StartupHelperUtil:97] There are no patches installed
+2026-03-23 04:09:46.390 INFO  [main][LoggingTimer:74] Starting com.liferay.portal.events.StartupHelperUtil#initResourceActions
+2026-03-23 04:09:46.501 INFO  [main][LoggingTimer:35] Completed com.liferay.portal.events.StartupHelperUtil#initResourceActions in 110 ms
+2026-03-23 04:09:47.070 INFO  [main][LicenseManager:-1] DXP Development license validation passed
+2026-03-23 04:09:48.010 INFO  [main][AutoDeployDir:152] Auto deploy scanner started for /opt/liferay/deploy
+2026-03-23 04:10:03.391 INFO  [SystemExecutorServiceUtil-1][Sidecar:103] Sidecar Elasticsearch liferay started at 127.0.0.1:9201
+2026-03-23 04:10:20.412 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260323041020292FTILTWTY/admin-theme.war
+2026-03-23 04:10:21.642 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260323041020292FTILTWTY/admin-theme.war copied successfully
+2026-03-23 04:10:23.340 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260323041023326NTIRHWKT/classic-theme.war
+2026-03-23 04:10:24.195 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260323041023326NTIRHWKT/classic-theme.war copied successfully
+2026-03-23 04:10:25.330 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260323041025316OAHDCFNW/dialect-theme.war
+2026-03-23 04:10:26.342 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260323041025316OAHDCFNW/dialect-theme.war copied successfully
+2026-03-23 04:10:27.334 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260323041027315TRHBPJPW/minium-theme.war
+2026-03-23 04:10:28.188 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260323041027315TRHBPJPW/minium-theme.war copied successfully
+2026-03-23 04:10:29.281 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:34] Copying themes for /opt/liferay/tomcat/temp/20260323041029267HZVJOVSM/speedwell-theme.war
+2026-03-23 04:10:29.975 INFO  [fileinstall-directory-watcher][BaseAutoDeployListener:41] Themes for /opt/liferay/tomcat/temp/20260323041029267HZVJOVSM/speedwell-theme.war copied successfully
